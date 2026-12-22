@@ -1,0 +1,33 @@
+/* Hallmark · macrostructure: Photographic · genre: atmospheric · theme: Graphite · nav: N9 edge text · footer: Ft2 spaced · H6 lower-left/full-bleed · anchor hue: cherry
+ * Alternate view: editorial · Atelier · H2 diptych 7:5 · N6 single rule · Ft1 · P5 H5 E4 S5 R5 V5
+ * Film selection and studio profile. Original concept stills, not client work. */
+:root {
+  --color-void: oklch(6% 0.006 280);
+  --color-coal: oklch(13% 0.008 270);
+  --color-light: oklch(98% 0.003 270);
+  --color-sheet: oklch(19% 0.012 277);
+  --color-accent: oklch(62% 0.233 12);
+  --color-focus: oklch(78% 0.152 10);
+  --color-rule: oklch(93% 0.01 268 / 0.23);
+  --color-ash: oklch(79% 0.014 270);
+  --color-tint: oklch(11% 0.025 320 / 0.67);
+  --color-haze: oklch(11% 0.017 260 / 0.03);
+  --color-shade: oklch(10% 0.008 270 / 0.83);
+  --color-line: oklch(98% 0.004 270 / 0.45);
+  --font-display: 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --font-book: 'Baskerville', 'Times New Roman', serif;
+  --font-mono: 'SFMono-Regular', Menlo, monospace;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --gutter: clamp(20px, 4.3vw, 96px);
+  --text-caption: clamp(12px, 1vw, 17px);
+  --text-index: clamp(13px, 1.1vw, 20px);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+}

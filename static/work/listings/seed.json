@@ -1,0 +1,1642 @@
+{
+  "enums": {
+    "DisposalAuctionStatus": {
+      "IN_PROGRESS": "진행중",
+      "TERMINATED": "종결",
+      "CANCELED": "취소",
+      "CONTRACT_AVAILABLE": "수의계약가능",
+      "CONTRACT_IN_PROGRESS": "계약진행",
+      "COMPLETED": "매각완료",
+      "STOPED": "중지"
+    },
+    "DisposalAuctionCategory": {
+      "LAND": "토지",
+      "APARTMENT": "아파트",
+      "MIXED_USE": "주상복합",
+      "VILLA": "빌라",
+      "DETACHED_HOUSE": "단독주택",
+      "MULTI_FAMILY_HOUSE": "다가구주택",
+      "ROW_HOUSE": "다세대주택",
+      "MULTI_ROOM": "다중주택",
+      "URBAN_LIVING": "도시형생활주택",
+      "TOWNHOUSE": "연립주택",
+      "COUNTRY_HOUSE": "전원주택",
+      "DORMITORY": "기숙사",
+      "COMPANY_HOUSING": "사택",
+      "OFFICIAL_RESIDENCE": "공관",
+      "OFFICETEL": "오피스텔",
+      "COMMERCIAL_RESIDENCE": "상가주택",
+      "MOBILE_HOME": "이동식주택",
+      "PREFABRICATED": "조립식주택",
+      "CONTAINER_HOUSE": "컨테이너주택",
+      "OTHER_RESIDENTIAL": "기타주거용건물",
+      "NEIGHBORHOOD_FACILITY": "근린생활시설",
+      "CULTURAL_ASSEMBLY": "문화및집회시설",
+      "RELIGIOUS": "종교시설",
+      "RETAIL": "판매시설",
+      "TRANSPORT": "운수시설",
+      "MEDICAL": "의료시설",
+      "EDUCATIONAL_RESEARCH": "교육연구시설",
+      "WELFARE": "노유자시설",
+      "TRAINING": "수련시설",
+      "SPORTS": "운동시설",
+      "OFFICE": "업무시설",
+      "LODGING": "숙박시설",
+      "ENTERTAINMENT": "위락시설",
+      "CORRECTIONAL_MILITARY": "교정및군사시설",
+      "BROADCAST_COMMUNICATION": "방송및통신시설",
+      "POWER_PLANT": "발전시설",
+      "CEMETERY": "묘지관련시설",
+      "TOURISM_REST": "관광휴게시설",
+      "PUBLIC": "공공용시설",
+      "ACCESSORY_BUILDING": "부속건축물",
+      "UNLICENSED_BUILDING": "무허가건축물",
+      "TEMPORARY_BUILDING": "가설건축물",
+      "OTHER_COMMERCIAL_OFFICE": "기타상가용및업무용",
+      "FACTORY": "공장시설",
+      "WAREHOUSE": "창고시설",
+      "HAZARDOUS_STORAGE": "위험물저장및처리시설",
+      "AUTOMOTIVE": "자동차관련시설",
+      "ANIMAL_PLANT": "동물및식물관련시설",
+      "WASTE_TREATMENT": "분뇨및쓰레기처리시설",
+      "MIXED_USE_BUILDING": "주/상용건물",
+      "OTHER_MIXED_USE": "기타용도복합건물"
+    },
+    "Region": {
+      "SEOUL": "서울",
+      "BUSAN": "부산",
+      "DAEGU": "대구",
+      "INCHEON": "인천",
+      "GWANGJU": "광주",
+      "DAEJEON": "대전",
+      "ULSAN": "울산",
+      "SEJONG": "세종시",
+      "GYEONGGI_DO": "경기도",
+      "GANGWON_DO": "강원도",
+      "CHUNGCHEONGBUK_DO": "충청북도",
+      "CHUNGCHEONGNAM_DO": "충청남도",
+      "JEOLLABUK_DO": "전라북도",
+      "JEOLLANAM_DO": "전라남도",
+      "GYEONGSANGBUK_DO": "경상북도",
+      "GYEONGSANGNAM_DO": "경상남도",
+      "JEJU": "제주"
+    },
+    "TermsType": {
+      "PERSONAL_PRIVACY": "개인정보처리방침",
+      "CUSTOMER_PRIVACY": "고객정보취급방침",
+      "CREDIT_USE_DISCLOSURE": "신용정보활용체제공시",
+      "CCTV_PRIVACY": "고정형 영상처리기기 운영 관리 방침",
+      "FINANCIAL_CONSUMER_PROTECTION_CHARTER": "금융소비자중심헌장",
+      "FINANCIAL_CONSUMER_PROTECTION_GUIDE": "금융소비자보호 안내",
+      "INFORMATION_BARRIER_POLICY": "정보교류차단 정책"
+    },
+    "DisclosureType": {
+      "MANAGEMENT": "경영공시",
+      "MATERIAL": "수시공시",
+      "CORPORATE_GOVERNANCE": "지배구조법공시",
+      "ETC": "기타공시"
+    }
+  },
+  "buy": [
+    {
+      "id": 1,
+      "title": "서울 성동구 한결 오피스 지하 1층 ~ 지상 7층 일괄 매각 공고",
+      "status": "IN_PROGRESS",
+      "category": "OFFICE",
+      "region": "SEOUL",
+      "date": "2026-12-21",
+      "views": 142,
+      "actual": 142,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-21\n매각 대상: 지하 1층 ~ 지상 7층 일괄\n물건 유형: 업무시설\n면적: 1,284.3 ㎡\n최저 입찰가: 52억 8,000만 원\n진행 상태: 진행중",
+      "image": "office.webp",
+      "files": [
+        {
+          "name": "한결 오피스 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuyEnOyauCDshLHrj5nqtawg7ZWc6rKwIOyYpO2UvOyKpCDsp4DtlZggMey4tSB+IOyngOyDgSA37Li1IOydvOq0hCDrp6TqsIEg6rO16rOgCuqzteqzoOydvDogMjAyNi0xMi0yMQrrp6TqsIEg64yA7IOBOiDsp4DtlZggMey4tSB+IOyngOyDgSA37Li1IOydvOq0hArrrLzqsbQg7Jyg7ZiVOiDsl4XrrLTsi5zshKQK66m07KCBOiAxLDI4NC4zIOOOoQrstZzsoIAg7J6F7LCw6rCAOiA1MuyWtSA4LDAwMOunjCDsm5AK7KeE7ZaJIOyDge2DnDog7KeE7ZaJ7KSR"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "경기도 성남시 여울 테라스 3동 201호 매각 공고",
+      "status": "CONTRACT_AVAILABLE",
+      "category": "VILLA",
+      "region": "GYEONGGI_DO",
+      "date": "2026-12-20",
+      "views": 89,
+      "actual": 89,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-20\n매각 대상: 201호\n물건 유형: 빌라\n면적: 118.2 ㎡\n매각 예정가: 8억 4,000만 원\n진행 상태: 수의계약가능",
+      "image": "terrace.webp",
+      "files": [
+        {
+          "name": "여울 테라스 3동 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuqyveq4sOuPhCDshLHrgqjsi5wg7Jes7Jq4IO2FjOudvOyKpCAz64+ZIDIwMe2YuCDrp6TqsIEg6rO16rOgCuqzteqzoOydvDogMjAyNi0xMi0yMArrp6TqsIEg64yA7IOBOiAyMDHtmLgK66y86rG0IOycoO2YlTog67mM6528CuuptOyggTogMTE4LjIg446hCuunpOqwgSDsmIjsoJXqsIA6IDjslrUgNCwwMDDrp4wg7JuQCuynhO2WiSDsg4Htg5w6IOyImOydmOqzhOyVveqwgOuKpQ=="
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "부산 해운대구 유리마루 타워 8층 전체 매각 공고",
+      "status": "CONTRACT_IN_PROGRESS",
+      "category": "OFFICE",
+      "region": "BUSAN",
+      "date": "2026-12-19",
+      "views": 217,
+      "actual": 217,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-19\n매각 대상: 8층 전체\n물건 유형: 업무시설\n면적: 324.6 ㎡\n최저 입찰가: 12억 3,000만 원\n진행 상태: 계약진행",
+      "image": "tower.webp",
+      "files": [
+        {
+          "name": "유리마루 타워 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuu2gOyCsCDtlbTsmrTrjIDqtawg7Jyg66as66eI66OoIO2DgOybjCA47Li1IOyghOyytCDrp6TqsIEg6rO16rOgCuqzteqzoOydvDogMjAyNi0xMi0xOQrrp6TqsIEg64yA7IOBOiA47Li1IOyghOyytArrrLzqsbQg7Jyg7ZiVOiDsl4XrrLTsi5zshKQK66m07KCBOiAzMjQuNiDjjqEK7LWc7KCAIOyeheywsOqwgDogMTLslrUgMywwMDDrp4wg7JuQCuynhO2WiSDsg4Htg5w6IOqzhOyVveynhO2WiQ=="
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "서울 종로구 고요 주택 토지 및 건물 일괄 매각 공고",
+      "status": "IN_PROGRESS",
+      "category": "DETACHED_HOUSE",
+      "region": "SEOUL",
+      "date": "2026-12-18",
+      "views": 260,
+      "actual": 260,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-18\n매각 대상: 토지 및 건물 일괄\n물건 유형: 단독주택\n면적: 196.4 ㎡\n최저 입찰가: 13억 6,000만 원\n진행 상태: 진행중",
+      "image": "house.webp",
+      "files": [
+        {
+          "name": "고요 주택 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuyEnOyauCDsooXroZzqtawg6rOg7JqUIOyjvO2DnSDthqDsp4Ag67CPIOqxtOusvCDsnbzqtIQg66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMTgK66ek6rCBIOuMgOyDgTog7Yag7KeAIOuwjyDqsbTrrLwg7J286rSECuusvOqxtCDsnKDtmJU6IOuLqOuPheyjvO2DnQrrqbTsoIE6IDE5Ni40IOOOoQrstZzsoIAg7J6F7LCw6rCAOiAxM+yWtSA2LDAwMOunjCDsm5AK7KeE7ZaJIOyDge2DnDog7KeE7ZaJ7KSR"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "인천 연수구 바다뜰 아파트 102동 1502호 매각 공고",
+      "status": "IN_PROGRESS",
+      "category": "APARTMENT",
+      "region": "INCHEON",
+      "date": "2026-12-17",
+      "views": 355,
+      "actual": 355,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-17\n매각 대상: 102동 1502호\n물건 유형: 아파트\n면적: 84.9 ㎡\n최저 입찰가: 4억 2,000만 원\n진행 상태: 진행중",
+      "image": "photos/5.webp",
+      "files": [
+        {
+          "name": "바다뜰 아파트 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuyduOyynCDsl7DsiJjqtawg67CU64uk65ywIOyVhO2MjO2KuCAxMDLrj5kgMTUwMu2YuCDrp6TqsIEg6rO16rOgCuqzteqzoOydvDogMjAyNi0xMi0xNwrrp6TqsIEg64yA7IOBOiAxMDLrj5kgMTUwMu2YuArrrLzqsbQg7Jyg7ZiVOiDslYTtjIztirgK66m07KCBOiA4NC45IOOOoQrstZzsoIAg7J6F7LCw6rCAOiA07Ja1IDIsMDAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDsp4TtlonspJE="
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "대전 유성구 푸른길 업무동 2층 201호 외 2개 호실 매각 공고",
+      "status": "COMPLETED",
+      "category": "OFFICE",
+      "region": "DAEJEON",
+      "date": "2026-12-16",
+      "views": 391,
+      "actual": 391,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-16\n매각 대상: 2층 201호 외 2개 호실\n물건 유형: 업무시설\n면적: 265.1 ㎡\n최저 입찰가: 6억 1,500만 원\n진행 상태: 매각완료",
+      "image": "photos/6.webp",
+      "files": [
+        {
+          "name": "푸른길 업무동 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuuMgOyghCDsnKDshLHqtawg7ZG466W46ri4IOyXheustOuPmSAy7Li1IDIwMe2YuCDsmbggMuqwnCDtmLjsi6Qg66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMTYK66ek6rCBIOuMgOyDgTogMuy4tSAyMDHtmLgg7Jm4IDLqsJwg7Zi47IukCuusvOqxtCDsnKDtmJU6IOyXheustOyLnOyEpArrqbTsoIE6IDI2NS4xIOOOoQrstZzsoIAg7J6F7LCw6rCAOiA27Ja1IDEsNTAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDrp6TqsIHsmYTro4w="
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "경기도 수원시 솔빛 빌라 나동 302호 매각 공고",
+      "status": "TERMINATED",
+      "category": "VILLA",
+      "region": "GYEONGGI_DO",
+      "date": "2026-12-15",
+      "views": 125,
+      "actual": 125,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-15\n매각 대상: 나동 302호\n물건 유형: 빌라\n면적: 62.4 ㎡\n최저 입찰가: 1억 8,000만 원\n진행 상태: 종결",
+      "image": "photos/7.webp",
+      "files": [
+        {
+          "name": "솔빛 빌라 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuqyveq4sOuPhCDsiJjsm5Dsi5wg7IaU67mbIOu5jOudvCDrgpjrj5kgMzAy7Zi4IOunpOqwgSDqs7Xqs6AK6rO16rOg7J28OiAyMDI2LTEyLTE1CuunpOqwgSDrjIDsg4E6IOuCmOuPmSAzMDLtmLgK66y86rG0IOycoO2YlTog67mM6528CuuptOyggTogNjIuNCDjjqEK7LWc7KCAIOyeheywsOqwgDogMeyWtSA4LDAwMOunjCDsm5AK7KeE7ZaJIOyDge2DnDog7KKF6rKw"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "강원도 강릉시 달빛마당 가동 101호 매각 공고",
+      "status": "CONTRACT_AVAILABLE",
+      "category": "TOWNHOUSE",
+      "region": "GANGWON_DO",
+      "date": "2026-12-14",
+      "views": 205,
+      "actual": 205,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-14\n매각 대상: 가동 101호\n물건 유형: 연립주택\n면적: 98.6 ㎡\n매각 예정가: 3억 2,500만 원\n진행 상태: 수의계약가능",
+      "image": "photos/8.webp",
+      "files": [
+        {
+          "name": "달빛마당 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuqwleybkOuPhCDqsJXrponsi5wg64us67mb66eI64u5IOqwgOuPmSAxMDHtmLgg66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMTQK66ek6rCBIOuMgOyDgTog6rCA64+ZIDEwMe2YuArrrLzqsbQg7Jyg7ZiVOiDsl7Drpr3so7ztg50K66m07KCBOiA5OC42IOOOoQrrp6TqsIEg7JiI7KCV6rCAOiAz7Ja1IDIsNTAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDsiJjsnZjqs4Tslb3qsIDriqU="
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "서울 영등포구 모래섬 비즈센터 10층 1001호 매각 공고",
+      "status": "IN_PROGRESS",
+      "category": "OFFICE",
+      "region": "SEOUL",
+      "date": "2026-12-13",
+      "views": 272,
+      "actual": 272,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-13\n매각 대상: 10층 1001호\n물건 유형: 업무시설\n면적: 211.5 ㎡\n최저 입찰가: 16억 5,000만 원\n진행 상태: 진행중",
+      "image": "photos/9.webp",
+      "files": [
+        {
+          "name": "모래섬 비즈센터 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuyEnOyauCDsmIHrk7Htj6zqtawg66qo656Y7ISsIOu5hOymiOyEvO2EsCAxMOy4tSAxMDAx7Zi4IOunpOqwgSDqs7Xqs6AK6rO16rOg7J28OiAyMDI2LTEyLTEzCuunpOqwgSDrjIDsg4E6IDEw7Li1IDEwMDHtmLgK66y86rG0IOycoO2YlTog7JeF66y07Iuc7ISkCuuptOyggTogMjExLjUg446hCuy1nOyggCDsnoXssLDqsIA6IDE27Ja1IDUsMDAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDsp4TtlonspJE="
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "광주 북구 오름채 B동 202호 매각 공고",
+      "status": "STOPED",
+      "category": "ROW_HOUSE",
+      "region": "GWANGJU",
+      "date": "2026-12-12",
+      "views": 189,
+      "actual": 189,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-12\n매각 대상: B동 202호\n물건 유형: 다세대주택\n면적: 74.3 ㎡\n최저 입찰가: 2억 1,000만 원\n진행 상태: 중지",
+      "image": "photos/10.webp",
+      "files": [
+        {
+          "name": "오름채 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuq0keyjvCDrtoHqtawg7Jik66aE7LGEIELrj5kgMjAy7Zi4IOunpOqwgSDqs7Xqs6AK6rO16rOg7J28OiAyMDI2LTEyLTEyCuunpOqwgSDrjIDsg4E6IELrj5kgMjAy7Zi4CuusvOqxtCDsnKDtmJU6IOuLpOyEuOuMgOyjvO2DnQrrqbTsoIE6IDc0LjMg446hCuy1nOyggCDsnoXssLDqsIA6IDLslrUgMSwwMDDrp4wg7JuQCuynhO2WiSDsg4Htg5w6IOykkeyngA=="
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "부산 수영구 파랑마을 아파트 3동 704호 매각 공고",
+      "status": "CANCELED",
+      "category": "APARTMENT",
+      "region": "BUSAN",
+      "date": "2026-12-11",
+      "views": 401,
+      "actual": 401,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-11\n매각 대상: 3동 704호\n물건 유형: 아파트\n면적: 59.9 ㎡\n최저 입찰가: 3억 5,000만 원\n진행 상태: 취소",
+      "image": "photos/11.webp",
+      "files": [
+        {
+          "name": "파랑마을 아파트 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuu2gOyCsCDsiJjsmIHqtawg7YyM656R66eI7J2EIOyVhO2MjO2KuCAz64+ZIDcwNO2YuCDrp6TqsIEg6rO16rOgCuqzteqzoOydvDogMjAyNi0xMi0xMQrrp6TqsIEg64yA7IOBOiAz64+ZIDcwNO2YuArrrLzqsbQg7Jyg7ZiVOiDslYTtjIztirgK66m07KCBOiA1OS45IOOOoQrstZzsoIAg7J6F7LCw6rCAOiAz7Ja1IDUsMDAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDst6jshow="
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "전라북도 전주시 나루 한옥 주택 및 부속 창고 매각 공고",
+      "status": "CONTRACT_IN_PROGRESS",
+      "category": "DETACHED_HOUSE",
+      "region": "JEOLLABUK_DO",
+      "date": "2026-12-10",
+      "views": 390,
+      "actual": 390,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-10\n매각 대상: 주택 및 부속 창고\n물건 유형: 단독주택\n면적: 149.8 ㎡\n최저 입찰가: 4억 6,000만 원\n진행 상태: 계약진행",
+      "image": "photos/12.webp",
+      "files": [
+        {
+          "name": "나루 한옥 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuyghOudvOu2geuPhCDsoITso7zsi5wg64KY66OoIO2VnOyYpSDso7ztg50g67CPIOu2gOyGjSDssL3qs6Ag66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMTAK66ek6rCBIOuMgOyDgTog7KO87YOdIOuwjyDrtoDsho0g7LC96rOgCuusvOqxtCDsnKDtmJU6IOuLqOuPheyjvO2DnQrrqbTsoIE6IDE0OS44IOOOoQrstZzsoIAg7J6F7LCw6rCAOiA07Ja1IDYsMDAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDqs4Tslb3sp4Ttlok="
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "경기도 이천시 길목 물류창고 토지 및 창고 일괄 매각 공고",
+      "status": "IN_PROGRESS",
+      "category": "WAREHOUSE",
+      "region": "GYEONGGI_DO",
+      "date": "2026-12-09",
+      "views": 376,
+      "actual": 376,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-09\n매각 대상: 토지 및 창고 일괄\n물건 유형: 창고시설\n면적: 2,039.1 ㎡\n최저 입찰가: 21억 9,000만 원\n진행 상태: 진행중",
+      "image": "photos/13.webp",
+      "files": [
+        {
+          "name": "길목 물류창고 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuqyveq4sOuPhCDsnbTsspzsi5wg6ri466qpIOusvOulmOywveqzoCDthqDsp4Ag67CPIOywveqzoCDsnbzqtIQg66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMDkK66ek6rCBIOuMgOyDgTog7Yag7KeAIOuwjyDssL3qs6Ag7J286rSECuusvOqxtCDsnKDtmJU6IOywveqzoOyLnOyEpArrqbTsoIE6IDIsMDM5LjEg446hCuy1nOyggCDsnoXssLDqsIA6IDIx7Ja1IDksMDAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDsp4TtlonspJE="
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "서울 마포구 온빛 오피스텔 603호 매각 공고",
+      "status": "COMPLETED",
+      "category": "OFFICETEL",
+      "region": "SEOUL",
+      "date": "2026-12-08",
+      "views": 632,
+      "actual": 632,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-08\n매각 대상: 603호\n물건 유형: 오피스텔\n면적: 34.1 ㎡\n최저 입찰가: 2억 4,500만 원\n진행 상태: 매각완료",
+      "image": "photos/14.webp",
+      "files": [
+        {
+          "name": "온빛 오피스텔 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuyEnOyauCDrp4jtj6zqtawg7Jio67mbIOyYpO2UvOyKpO2FlCA2MDPtmLgg66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMDgK66ek6rCBIOuMgOyDgTogNjAz7Zi4CuusvOqxtCDsnKDtmJU6IOyYpO2UvOyKpO2FlArrqbTsoIE6IDM0LjEg446hCuy1nOyggCDsnoXssLDqsIA6IDLslrUgNCw1MDDrp4wg7JuQCuynhO2WiSDsg4Htg5w6IOunpOqwgeyZhOujjA=="
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "제주 제주시 해질녘 부지 토지 2필지 일괄 매각 공고",
+      "status": "CONTRACT_AVAILABLE",
+      "category": "LAND",
+      "region": "JEJU",
+      "date": "2026-12-07",
+      "views": 518,
+      "actual": 518,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-07\n매각 대상: 토지 2필지 일괄\n물건 유형: 토지\n면적: 798.5 ㎡\n매각 예정가: 3억 9,000만 원\n진행 상태: 수의계약가능",
+      "image": "photos/15.webp",
+      "files": [
+        {
+          "name": "해질녘 부지 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuygnOyjvCDsoJzso7zsi5wg7ZW07KeI64WYIOu2gOyngCDthqDsp4AgMu2VhOyngCDsnbzqtIQg66ek6rCBIOqzteqzoArqs7Xqs6Dsnbw6IDIwMjYtMTItMDcK66ek6rCBIOuMgOyDgTog7Yag7KeAIDLtlYTsp4Ag7J286rSECuusvOqxtCDsnKDtmJU6IO2GoOyngArrqbTsoIE6IDc5OC41IOOOoQrrp6TqsIEg7JiI7KCV6rCAOiAz7Ja1IDksMDAw66eMIOybkArsp4Ttlokg7IOB7YOcOiDsiJjsnZjqs4Tslb3qsIDriqU="
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "대구 수성구 세모 상가 101호 및 102호 매각 공고",
+      "status": "IN_PROGRESS",
+      "category": "NEIGHBORHOOD_FACILITY",
+      "region": "DAEGU",
+      "date": "2026-12-06",
+      "views": 452,
+      "actual": 452,
+      "author": "demo01",
+      "visible": true,
+      "contents": "공고일: 2026-12-06\n매각 대상: 101호 및 102호\n물건 유형: 근린생활시설\n면적: 135.7 ㎡\n최저 입찰가: 5억 2,000만 원\n진행 상태: 진행중",
+      "image": "photos/16.webp",
+      "files": [
+        {
+          "name": "세모 상가 매각 명세서 (시안).txt",
+          "url": "data:text/plain;base64,6rCA7IOBIOunpOusvOqzvCDsg53shLEg7J2066+47KeA66GcIOq1rOyEse2VnCDsi5zslYjsnoXri4jri6QuIOyLpOygnCDsnoXssLDsnYAg67Cb7KeAIOyViuyKteuLiOuLpC4KCuuMgOq1rCDsiJjshLHqtawg7IS466qoIOyDgeqwgCAxMDHtmLgg67CPIDEwMu2YuCDrp6TqsIEg6rO16rOgCuqzteqzoOydvDogMjAyNi0xMi0wNgrrp6TqsIEg64yA7IOBOiAxMDHtmLgg67CPIDEwMu2YuArrrLzqsbQg7Jyg7ZiVOiDqt7zrprDsg53tmZzsi5zshKQK66m07KCBOiAxMzUuNyDjjqEK7LWc7KCAIOyeheywsOqwgDogNeyWtSAyLDAwMOunjCDsm5AK7KeE7ZaJIOyDge2DnDog7KeE7ZaJ7KSR"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": 16,
+      "title": "연말연시 상담 창구 운영 시간 안내",
+      "date": "2026-12-18",
+      "views": 172,
+      "actual": 172,
+      "author": "demo01",
+      "visible": true,
+      "contents": "연말연시 기간의 상담 창구 운영 시간을 안내합니다.\n12월 31일은 오후 3시까지 운영하고, 1월 4일부터 평소 시간대로 운영합니다.",
+      "image": "office.webp",
+      "files": [
+        {
+          "name": "연말연시 운영 시간표 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsl7Drp5Dsl7Dsi5wg7IOB64u0IOywveq1rCDsmrTsmIEg7Iuc6rCEIOyViOuCtAoK7Jew66eQ7Jew7IucIOq4sOqwhOydmCDsg4Hri7Qg7LC96rWsIOyatOyYgSDsi5zqsITsnYQg7JWI64K07ZWY64qUIOq4gOyeheuLiOuLpC4KMTLsm5QgMzHsnbzsnYAg7Jik7ZuEIDPsi5zquYzsp4Ag7Jq07JiB7ZWY6rOgLCAx7JuUIDTsnbzrtoDthLAg7Y+J7IaMIOyLnOqwhOuMgOuhnCDsmrTsmIHtlZjripQg7IOB7Zmp7J2EIOqwgOygle2WiOyKteuLiOuLpC4="
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "한결 오피스 공개 매각 설명회 개최",
+      "date": "2026-12-10",
+      "views": 455,
+      "actual": 455,
+      "author": "demo01",
+      "visible": true,
+      "contents": "가상 매물인 한결 오피스의 매각 조건과 일정을 설명하는 행사입니다.\n1부에서는 물건 개요를, 2부에서는 신청 절차와 제출 서류를 다룹니다.",
+      "image": "house.webp",
+      "files": [
+        {
+          "name": "설명회 진행 순서 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrtlZzqsrAg7Jik7ZS87IqkIOqzteqwnCDrp6TqsIEg7ISk66qF7ZqMIOqwnOy1nAoK6rCA7IOBIOunpOusvOyduCDtlZzqsrAg7Jik7ZS87Iqk7J2YIOunpOqwgSDsobDqsbTqs7wg7J287KCV7J2EIOyEpOuqhe2VmOuKlCDtlonsgqzsnoXri4jri6QuCjHrtoDsl5DshJzripQg66y86rG0IOqwnOyalOulvCwgMuu2gOyXkOyEnOuKlCDsi6Dssq0g7KCI7LCo7JmAIOygnOy2nCDshJzrpZjrpbwg64uk66O564uI64ukLg=="
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "홈페이지 정기 점검 안내",
+      "date": "2026-11-26",
+      "views": 318,
+      "actual": 318,
+      "author": "demo01",
+      "visible": true,
+      "contents": "점검 시간에는 물건 조회와 문의 접수를 잠시 이용할 수 없습니다.\n점검 일시: 11월 29일 일요일 오전 1시부터 5시까지",
+      "image": "",
+      "files": []
+    },
+    {
+      "id": 13,
+      "title": "부동산신탁 기초 강좌 참가자 모집",
+      "date": "2026-11-12",
+      "views": 181,
+      "actual": 181,
+      "author": "demo01",
+      "visible": true,
+      "contents": "토지신탁, 담보신탁, 관리신탁의 차이를 사례로 배우는 강좌입니다.\n모집 인원은 30명이고 온라인으로 진행하는 상황을 가정했습니다.",
+      "image": "tower.webp",
+      "files": [
+        {
+          "name": "강좌 계획표 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrrtoDrj5nsgrDsi6Dtg4Eg6riw7LSIIOqwleyijCDssLjqsIDsnpAg66qo7KeRCgrthqDsp4Dsi6Dtg4EsIOuLtOuztOyLoO2DgSwg6rSA66as7Iug7YOB7J2YIOywqOydtOulvCDsgqzroYDroZwg67Cw7Jqw64qUIOqwleyijOyeheuLiOuLpC4K66qo7KeRIOyduOybkOydgCAzMOuqheydtOqzoCDsmKjrnbzsnbjsnLzroZwg7KeE7ZaJ7ZWY64qUIOyDge2ZqeydhCDqsIDsoJXtlojsirXri4jri6Qu"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "여울 테라스 현장 안전 점검 실시",
+      "date": "2026-10-29",
+      "views": 464,
+      "actual": 464,
+      "author": "demo01",
+      "visible": true,
+      "contents": "가상 현장인 여울 테라스에서 난간, 소방 설비, 비상 통로를 살펴보는 점검입니다.\n점검 항목과 조치 예정일은 첨부한 예시 표에서 볼 수 있습니다.",
+      "image": "terrace.webp",
+      "files": [
+        {
+          "name": "안전 점검 항목표 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsl6zsmrgg7YWM65287IqkIO2YhOyepSDslYjsoIQg7KCQ6rKAIOyLpOyLnAoK6rCA7IOBIO2YhOyepeyduCDsl6zsmrgg7YWM65287Iqk7JeQ7IScIOuCnOqwhCwg7IaM67CpIOyEpOu5hCwg67mE7IOBIO2GteuhnOulvCDsgrTtjrTrs7TripQg7KCQ6rKA7J6F64uI64ukLgrsoJDqsoAg7ZWt66qp6rO8IOyhsOy5mCDsmIjsoJXsnbzsnYAg7LKo67aA7ZWcIOyYiOyLnCDtkZzsl5DshJwg67O8IOyImCDsnojsirXri4jri6Qu"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "공매 물건 검색 기능 개선",
+      "date": "2026-10-15",
+      "views": 327,
+      "actual": 327,
+      "author": "demo01",
+      "visible": true,
+      "contents": "지역, 진행 상태, 물건 유형을 함께 골라 검색할 수 있습니다.\n목록은 카드형과 목록형 가운데 편한 방식으로 볼 수 있습니다.",
+      "image": "photos/6.webp",
+      "files": []
+    },
+    {
+      "id": 10,
+      "title": "가을맞이 하천 정화 활동",
+      "date": "2026-09-24",
+      "views": 190,
+      "actual": 190,
+      "author": "demo01",
+      "visible": true,
+      "contents": "가상의 봉사단이 달빛천 산책로에서 진행한 정화 활동을 소개합니다.\n참가자는 두 조로 나누어 산책로와 둔치를 정리했습니다.",
+      "image": "photos/8.webp",
+      "files": []
+    },
+    {
+      "id": 9,
+      "title": "추석 연휴 고객 상담 휴무 안내",
+      "date": "2026-09-08",
+      "views": 473,
+      "actual": 473,
+      "author": "demo01",
+      "visible": true,
+      "contents": "연휴 기간에는 전화와 방문 상담을 쉽니다.\n연휴 중 접수한 문의는 다음 영업일부터 차례로 답변하는 상황을 가정했습니다.",
+      "image": "",
+      "files": []
+    },
+    {
+      "id": 8,
+      "title": "유리마루 타워 입주사 간담회",
+      "date": "2026-08-20",
+      "views": 336,
+      "actual": 336,
+      "author": "demo01",
+      "visible": true,
+      "contents": "가상 건물 유리마루 타워의 입주사와 공용 공간 이용 방법을 논의하는 자리입니다.\n주차, 냉난방, 회의실 예약을 주요 안건으로 정했습니다.",
+      "image": "photos/9.webp",
+      "files": [
+        {
+          "name": "간담회 안건 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsnKDrpqzrp4jro6gg7YOA7JuMIOyeheyjvOyCrCDqsITri7TtmowKCuqwgOyDgSDqsbTrrLwg7Jyg66as66eI66OoIO2DgOybjOydmCDsnoXso7zsgqzsmYAg6rO17JqpIOqzteqwhCDsnbTsmqkg67Cp67KV7J2EIOuFvOydmO2VmOuKlCDsnpDrpqzsnoXri4jri6QuCuyjvOywqCwg64OJ64Kc67CpLCDtmozsnZjsi6Qg7JiI7JW97J2EIOyjvOyalCDslYjqsbTsnLzroZwg7KCV7ZaI7Iq164uI64ukLg=="
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여름철 건물 관리 요령",
+      "date": "2026-08-04",
+      "views": 199,
+      "actual": 199,
+      "author": "demo01",
+      "visible": true,
+      "contents": "집중 호우 전에 배수구와 옥상 방수 상태를 확인하세요.\n지하 공간의 물막이판 위치와 비상 연락망도 함께 점검하세요.",
+      "image": "photos/13.webp",
+      "files": [
+        {
+          "name": "여름철 점검표 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsl6zrpoTssqAg6rG066y8IOq0gOumrCDsmpTroLkKCuynkeykkSDtmLjsmrAg7KCE7JeQIOuwsOyImOq1rOyZgCDsmKXsg4Eg67Cp7IiYIOyDge2DnOulvCDtmZXsnbjtlZjshLjsmpQuCuyngO2VmCDqs7XqsITsnZgg66y866eJ7J207YyQIOychOy5mOyZgCDruYTsg4Eg7Jew652966ed64+EIO2VqOq7mCDsoJDqsoDtlZjshLjsmpQu"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "전자우편 사칭 주의 안내",
+      "date": "2026-07-16",
+      "views": 482,
+      "actual": 482,
+      "author": "demo01",
+      "visible": true,
+      "contents": "출처가 분명하지 않은 전자우편의 첨부파일은 열지 마세요.\n계좌번호나 비밀번호를 묻는 전자우편에는 답하지 마세요.",
+      "image": "",
+      "files": []
+    },
+    {
+      "id": 5,
+      "title": "나루 한옥 보존 이야기",
+      "date": "2026-06-25",
+      "views": 345,
+      "actual": 345,
+      "author": "demo01",
+      "visible": true,
+      "contents": "가상 매물 나루 한옥의 기둥과 창호를 손질하는 과정을 담았습니다.\n원래 자재를 되도록 살리고 필요한 부분만 바꾸는 방식을 소개합니다.",
+      "image": "photos/12.webp",
+      "files": []
+    },
+    {
+      "id": 4,
+      "title": "상반기 고객 만족도 조사 참여 안내",
+      "date": "2026-06-02",
+      "views": 208,
+      "actual": 208,
+      "author": "demo01",
+      "visible": true,
+      "contents": "상담 과정과 홈페이지 이용 경험을 묻는 조사입니다.\n이 시안에서는 응답을 받거나 저장하지 않습니다.",
+      "image": "photos/14.webp",
+      "files": [
+        {
+          "name": "조사 문항 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsg4HrsJjquLAg6rOg6rCdIOunjOyhseuPhCDsobDsgqwg7LC47JesIOyViOuCtAoK7IOB64u0IOqzvOygleqzvCDtmYjtjpjsnbTsp4Ag7J207JqpIOqyve2XmOydhCDrrLvripQg7KGw7IKs7J6F64uI64ukLgrsnbQg7Iuc7JWI7JeQ7ISc64qUIOydkeuLteydhCDrsJvqsbDrgpgg7KCA7J6l7ZWY7KeAIOyViuyKteuLiOuLpC4="
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "길목 물류창고 현장 견학",
+      "date": "2026-05-14",
+      "views": 491,
+      "actual": 491,
+      "author": "demo01",
+      "visible": true,
+      "contents": "가상 매물 길목 물류창고의 하역장과 보관 구역을 둘러보는 견학입니다.\n안전모와 안전화를 갖춘 참가자만 입장하는 조건을 가정했습니다.",
+      "image": "photos/13.webp",
+      "files": []
+    },
+    {
+      "id": 2,
+      "title": "신탁 용어집 공개",
+      "date": "2026-04-21",
+      "views": 354,
+      "actual": 354,
+      "author": "demo01",
+      "visible": true,
+      "contents": "위탁자, 수탁자, 수익자처럼 자주 쓰는 용어를 쉬운 말로 정리했습니다.\n용어집은 첨부파일로 볼 수 있습니다.",
+      "image": "",
+      "files": [
+        {
+          "name": "신탁 용어집 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsi6Dtg4Eg7Jqp7Ja07KeRIOqzteqwnAoK7JyE7YOB7J6QLCDsiJjtg4HsnpAsIOyImOydteyekOyymOufvCDsnpDso7wg7JOw64qUIOyaqeyWtOulvCDsiazsmrQg66eQ66GcIOygleumrO2WiOyKteuLiOuLpC4K7Jqp7Ja07KeR7J2AIOyyqOu2gO2MjOydvOuhnCDrs7wg7IiYIOyeiOyKteuLiOuLpC4="
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "봄철 화재 예방 안내",
+      "date": "2026-03-19",
+      "views": 217,
+      "actual": 217,
+      "author": "demo01",
+      "visible": true,
+      "contents": "건조한 날에는 공용 공간의 전기 설비와 소화기를 먼저 확인하세요.\n비상구 앞에는 물건을 쌓아 두지 마세요.",
+      "image": "photos/5.webp",
+      "files": []
+    }
+  ],
+  "disclosures": [
+    {
+      "id": 25,
+      "title": "본점 소재지 변경 공시",
+      "type": "MATERIAL",
+      "date": "2026-11-20",
+      "views": 145,
+      "actual": 145,
+      "author": "demo01",
+      "visible": true,
+      "contents": "본점 소재지 변경 공시의 화면 구성을 보여 주는 서식입니다.\n변경 전 주소: 예시 항목 (실제 값 없음)\n변경 후 주소: 예시 항목 (실제 값 없음)\n변경 예정일: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "본점 소재지 변경 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrrs7jsoJAg7IaM7J6s7KeAIOuzgOqyvSDqs7Xsi5wKCuuzgOqyvSDsoIQg7KO87IaMOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK67OA6rK9IO2bhCDso7zshow6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrrs4Dqsr0g7JiI7KCV7J28OiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "2026년 3분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2026-11-14",
+      "views": 428,
+      "actual": 428,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2026년 3분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2026년 3분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI264WEIDPrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "신탁보수 기준표 개정 안내",
+      "type": "ETC",
+      "date": "2026-11-05",
+      "views": 291,
+      "actual": 291,
+      "author": "demo01",
+      "visible": true,
+      "contents": "신탁보수 기준표 개정 안내의 화면 구성을 보여 주는 서식입니다.\n적용 대상: 예시 항목 (실제 값 없음)\n개정 항목: 예시 항목 (실제 값 없음)\n시행일: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "신탁보수 기준표 개정 안내 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsi6Dtg4Hrs7TsiJgg6riw7KSA7ZGcIOqwnOyglSDslYjrgrQKCuyggeyaqSDrjIDsg4E6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrqsJzsoJUg7ZWt66qpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7Iuc7ZaJ7J28OiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "사외이사 선임 공시",
+      "type": "CORPORATE_GOVERNANCE",
+      "date": "2026-10-08",
+      "views": 154,
+      "actual": 154,
+      "author": "demo01",
+      "visible": true,
+      "contents": "사외이사 선임 공시의 화면 구성을 보여 주는 서식입니다.\n선임 대상: 예시 항목 (실제 값 없음)\n임기: 예시 항목 (실제 값 없음)\n선임 절차: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "사외이사 선임 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsgqzsmbjsnbTsgqwg7ISg7J6EIOqzteyLnAoK7ISg7J6EIOuMgOyDgTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuyehOq4sDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuyEoOyehCDsoIjssKg6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQ=="
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "정관 일부 변경 공시",
+      "type": "MATERIAL",
+      "date": "2026-09-11",
+      "views": 437,
+      "actual": 437,
+      "author": "demo01",
+      "visible": true,
+      "contents": "정관 일부 변경 공시의 화면 구성을 보여 주는 서식입니다.\n변경 조항: 예시 항목 (실제 값 없음)\n변경 사유: 예시 항목 (실제 값 없음)\n시행일: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "정관 일부 변경 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsoJXqtIAg7J2867aAIOuzgOqyvSDqs7Xsi5wKCuuzgOqyvSDsobDtla06IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrrs4Dqsr0g7IKs7JygOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7Iuc7ZaJ7J28OiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "2026년 2분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2026-08-14",
+      "views": 300,
+      "actual": 300,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2026년 2분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2026년 2분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI264WEIDLrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "민원 처리 현황 공시",
+      "type": "ETC",
+      "date": "2026-08-13",
+      "views": 163,
+      "actual": 163,
+      "author": "demo01",
+      "visible": true,
+      "contents": "민원 처리 현황 공시의 화면 구성을 보여 주는 서식입니다.\n접수 건수: 예시 항목 (실제 값 없음)\n처리 건수: 예시 항목 (실제 값 없음)\n주요 유형: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "민원 처리 현황 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrrr7zsm5Ag7LKY66asIO2YhO2ZqSDqs7Xsi5wKCuygkeyImCDqsbTsiJg6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrsspjrpqwg6rG07IiYOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7KO87JqUIOycoO2YlTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwp"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "이사회 내 위원회 구성 변경 공시",
+      "type": "CORPORATE_GOVERNANCE",
+      "date": "2026-07-09",
+      "views": 446,
+      "actual": 446,
+      "author": "demo01",
+      "visible": true,
+      "contents": "이사회 내 위원회 구성 변경 공시의 화면 구성을 보여 주는 서식입니다.\n위원회 이름: 예시 항목 (실제 값 없음)\n변경 전 구성: 예시 항목 (실제 값 없음)\n변경 후 구성: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "이사회 내 위원회 구성 변경 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsnbTsgqztmowg64K0IOychOybkO2ajCDqtazshLEg67OA6rK9IOqzteyLnAoK7JyE7JuQ7ZqMIOydtOumhDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuuzgOqyvSDsoIQg6rWs7ISxOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK67OA6rK9IO2bhCDqtazshLE6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQ=="
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "임시 주주총회 소집 공시",
+      "type": "MATERIAL",
+      "date": "2026-06-18",
+      "views": 309,
+      "actual": 309,
+      "author": "demo01",
+      "visible": true,
+      "contents": "임시 주주총회 소집 공시의 화면 구성을 보여 주는 서식입니다.\n일시: 예시 항목 (실제 값 없음)\n장소: 예시 항목 (실제 값 없음)\n회의 안건: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "임시 주주총회 소집 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsnoTsi5wg7KO87KO87LSd7ZqMIOyGjOynkSDqs7Xsi5wKCuydvOyLnDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuyepeyGjDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCu2ajOydmCDslYjqsbQ6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQ=="
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "전자금융 이용 시간 변경 안내",
+      "type": "ETC",
+      "date": "2026-05-21",
+      "views": 172,
+      "actual": 172,
+      "author": "demo01",
+      "visible": true,
+      "contents": "전자금융 이용 시간 변경 안내의 화면 구성을 보여 주는 서식입니다.\n변경 전 시간: 예시 항목 (실제 값 없음)\n변경 후 시간: 예시 항목 (실제 값 없음)\n시행일: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "전자금융 이용 시간 변경 안내 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsoITsnpDquIjsnLUg7J207JqpIOyLnOqwhCDrs4Dqsr0g7JWI64K0Cgrrs4Dqsr0g7KCEIOyLnOqwhDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuuzgOqyvSDtm4Qg7Iuc6rCEOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7Iuc7ZaJ7J28OiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "2026년 1분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2026-05-14",
+      "views": 455,
+      "actual": 455,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2026년 1분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2026년 1분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI264WEIDHrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "지배구조 연차보고서",
+      "type": "CORPORATE_GOVERNANCE",
+      "date": "2026-03-27",
+      "views": 318,
+      "actual": 318,
+      "author": "demo01",
+      "visible": true,
+      "contents": "지배구조 연차보고서의 화면 구성을 보여 주는 서식입니다.\n이사회 운영: 예시 항목 (실제 값 없음)\n위원회 활동: 예시 항목 (실제 값 없음)\n내부통제 체계: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "지배구조 연차보고서 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsp4DrsLDqtazsobAg7Jew7LCo67O06rOg7IScCgrsnbTsgqztmowg7Jq07JiBOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7JyE7JuQ7ZqMIO2ZnOuPmTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuuCtOu2gO2GteygnCDssrTqs4Q6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQ=="
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "외부 감사인 선임 공시",
+      "type": "MATERIAL",
+      "date": "2026-03-05",
+      "views": 181,
+      "actual": 181,
+      "author": "demo01",
+      "visible": true,
+      "contents": "외부 감사인 선임 공시의 화면 구성을 보여 주는 서식입니다.\n선임 대상: 예시 항목 (실제 값 없음)\n계약 기간: 예시 항목 (실제 값 없음)\n선임 사유: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "외부 감사인 선임 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsmbjrtoAg6rCQ7IKs7J24IOyEoOyehCDqs7Xsi5wKCuyEoOyehCDrjIDsg4E6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrqs4Tslb0g6riw6rCEOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7ISg7J6EIOyCrOycoDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwp"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "2025년 4분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2026-02-14",
+      "views": 464,
+      "actual": 464,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2025년 4분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2025년 4분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI164WEIDTrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "휴면 재산 조회 안내",
+      "type": "ETC",
+      "date": "2026-02-10",
+      "views": 327,
+      "actual": 327,
+      "author": "demo01",
+      "visible": true,
+      "contents": "휴면 재산 조회 안내의 화면 구성을 보여 주는 서식입니다.\n조회 대상: 예시 항목 (실제 값 없음)\n조회 방법: 예시 항목 (실제 값 없음)\n필요 서류: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "휴면 재산 조회 안내 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrtnLTrqbQg7J6s7IKwIOyhsO2ajCDslYjrgrQKCuyhsO2ajCDrjIDsg4E6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrsobDtmowg67Cp67KVOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7ZWE7JqUIOyEnOulmDog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwp"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "지배구조 내부규범 개정 공시",
+      "type": "CORPORATE_GOVERNANCE",
+      "date": "2025-12-04",
+      "views": 190,
+      "actual": 190,
+      "author": "demo01",
+      "visible": true,
+      "contents": "지배구조 내부규범 개정 공시의 화면 구성을 보여 주는 서식입니다.\n개정 조항: 예시 항목 (실제 값 없음)\n개정 사유: 예시 항목 (실제 값 없음)\n시행일: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "지배구조 내부규범 개정 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsp4DrsLDqtazsobAg64K067aA6rec67KUIOqwnOyglSDqs7Xsi5wKCuqwnOyglSDsobDtla06IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrqsJzsoJUg7IKs7JygOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7Iuc7ZaJ7J28OiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "2025년 3분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2025-11-14",
+      "views": 473,
+      "actual": 473,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2025년 3분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2025년 3분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI164WEIDPrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "영업점 이전 공시",
+      "type": "MATERIAL",
+      "date": "2025-10-23",
+      "views": 336,
+      "actual": 336,
+      "author": "demo01",
+      "visible": true,
+      "contents": "영업점 이전 공시의 화면 구성을 보여 주는 서식입니다.\n이전 대상: 예시 항목 (실제 값 없음)\n이전 위치: 예시 항목 (실제 값 없음)\n이전일: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "영업점 이전 공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgrsmIHsl4XsoJAg7J207KCEIOqzteyLnAoK7J207KCEIOuMgOyDgTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuydtOyghCDsnITsuZg6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQrsnbTsoITsnbw6IOyYiOyLnCDtla3rqqkgKOyLpOygnCDqsJIg7JeG7J2MKQ=="
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "2025년 2분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2025-08-14",
+      "views": 199,
+      "actual": 199,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2025년 2분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2025년 2분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI164WEIDLrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "2025년 1분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2025-05-14",
+      "views": 482,
+      "actual": 482,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2025년 1분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2025년 1분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI164WEIDHrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "2024년 4분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2025-02-14",
+      "views": 345,
+      "actual": 345,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2024년 4분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2024년 4분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI064WEIDTrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "2024년 3분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2024-11-14",
+      "views": 208,
+      "actual": 208,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2024년 3분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2024년 3분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI064WEIDPrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "2024년 2분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2024-08-14",
+      "views": 491,
+      "actual": 491,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2024년 2분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2024년 2분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI064WEIDLrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "2024년 1분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2024-05-14",
+      "views": 354,
+      "actual": 354,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2024년 1분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2024년 1분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDI064WEIDHrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "2023년 4분기 경영공시",
+      "type": "MANAGEMENT",
+      "date": "2024-02-14",
+      "views": 217,
+      "actual": 217,
+      "author": "demo01",
+      "visible": true,
+      "contents": "2023년 4분기 경영공시의 화면 구성을 보여 주는 서식입니다.\n회사 개요: 예시 항목 (실제 값 없음)\n재무 현황: 예시 항목 (실제 값 없음)\n위험 관리 현황: 예시 항목 (실제 값 없음)",
+      "image": "",
+      "files": [
+        {
+          "name": "2023년 4분기 경영공시 (예시).txt",
+          "url": "data:text/plain;base64,7ZmU66m0IO2ZleyduOyaqSDsmIjsi5zsnoXri4jri6QuIOyLpOygnCDtmozsgqzsnZgg7IaM7IudLCDqs7Xsi5wsIOyVveq0gOydtCDslYTri5nri4jri6QuCgoyMDIz64WEIDTrtoTquLAg6rK97JiB6rO17IucCgrtmozsgqwg6rCc7JqUOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCkK7J6s66y0IO2YhO2ZqTog7JiI7IucIO2VreuqqSAo7Iuk7KCcIOqwkiDsl4bsnYwpCuychO2XmCDqtIDrpqwg7ZiE7ZmpOiDsmIjsi5wg7ZWt66qpICjsi6TsoJwg6rCSIOyXhuydjCk="
+        }
+      ]
+    }
+  ],
+  "ads": [
+    {
+      "id": 12,
+      "type": "POPUP",
+      "title": "연말연시 상담 시간 안내",
+      "contents": "연말연시 기간에는 상담 창구 운영 시간이 달라집니다.",
+      "link": "?view=company/news",
+      "image": "banners/popup-12.svg",
+      "start": "2026-12-15",
+      "end": "2027-01-31",
+      "visible": true,
+      "views": 228
+    },
+    {
+      "id": 11,
+      "type": "POPUP",
+      "title": "공매 물건 검색 이용 안내",
+      "contents": "지역, 진행 상태, 물건 유형으로 가상 매물을 찾아볼 수 있습니다.\n실제 입찰은 받지 않습니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "visible": true,
+      "views": 139
+    },
+    {
+      "id": 10,
+      "type": "POPUP",
+      "title": "홈페이지 정기 점검",
+      "contents": "점검 시간에는 일부 화면을 이용할 수 없습니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "visible": true,
+      "views": 350
+    },
+    {
+      "id": 9,
+      "type": "POPUP",
+      "title": "부동산신탁 기초 강좌",
+      "contents": "신탁의 종류를 사례로 배우는 온라인 강좌입니다.",
+      "link": "?view=biz-guide/real-estate-trust",
+      "image": "banners/popup-9.svg",
+      "start": "2026-11-09",
+      "end": "2026-11-30",
+      "visible": true,
+      "views": 261
+    },
+    {
+      "id": 8,
+      "type": "POPUP",
+      "title": "검색 화면 개선 안내",
+      "contents": "카드형과 목록형 보기를 고를 수 있습니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-10-12",
+      "end": "2026-10-31",
+      "visible": true,
+      "views": 172
+    },
+    {
+      "id": 7,
+      "type": "POPUP",
+      "title": "추석 연휴 상담 휴무",
+      "contents": "연휴 기간에는 전화와 방문 상담을 쉽니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-09-07",
+      "end": "2026-09-27",
+      "visible": true,
+      "views": 83
+    },
+    {
+      "id": 6,
+      "type": "POPUP",
+      "title": "여름철 건물 관리 요령",
+      "contents": "배수구와 옥상 방수 상태를 미리 확인하세요.",
+      "link": "",
+      "image": "banners/popup-6.svg",
+      "start": "2026-08-03",
+      "end": "2026-08-31",
+      "visible": true,
+      "views": 294
+    },
+    {
+      "id": 5,
+      "type": "POPUP",
+      "title": "전자우편 사칭 주의",
+      "contents": "출처가 분명하지 않은 첨부파일은 열지 마세요.",
+      "link": "",
+      "image": "",
+      "start": "2026-07-13",
+      "end": "2026-07-31",
+      "visible": true,
+      "views": 205
+    },
+    {
+      "id": 4,
+      "type": "POPUP",
+      "title": "고객 만족도 조사",
+      "contents": "이 시안에서는 응답을 받거나 저장하지 않습니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "visible": true,
+      "views": 116
+    },
+    {
+      "id": 3,
+      "type": "POPUP",
+      "title": "현장 견학 신청 안내",
+      "contents": "가상 매물 길목 물류창고의 견학 일정을 소개합니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-05-11",
+      "end": "2026-05-22",
+      "visible": true,
+      "views": 327
+    },
+    {
+      "id": 2,
+      "type": "POPUP",
+      "title": "신탁 용어집 공개",
+      "contents": "자주 쓰는 신탁 용어를 쉬운 말로 정리했습니다.",
+      "link": "",
+      "image": "",
+      "start": "2026-04-20",
+      "end": "2026-05-10",
+      "visible": true,
+      "views": 238
+    },
+    {
+      "id": 1,
+      "type": "POPUP",
+      "title": "봄철 화재 예방 안내",
+      "contents": "비상구 앞에는 물건을 쌓아 두지 마세요.",
+      "link": "",
+      "image": "",
+      "start": "2026-03-16",
+      "end": "2026-04-05",
+      "visible": true,
+      "views": 149
+    },
+    {
+      "id": 101,
+      "type": "BANNER",
+      "title": "공매 물건 한눈에 보기",
+      "contents": "",
+      "link": "?view=biz-information/auction-properties&category=all",
+      "image": "banners/banner-1.svg",
+      "start": "2025-01-01",
+      "end": "2030-12-31",
+      "visible": true,
+      "views": 0
+    },
+    {
+      "id": 102,
+      "type": "BANNER",
+      "title": "신탁업무 알아보기",
+      "contents": "",
+      "link": "?view=biz-guide/real-estate-trust",
+      "image": "banners/banner-2.svg",
+      "start": "2025-01-01",
+      "end": "2030-12-31",
+      "visible": true,
+      "views": 0
+    },
+    {
+      "id": 103,
+      "type": "BANNER",
+      "title": "자주 묻는 질문",
+      "contents": "",
+      "link": "?view=customer-support/faq",
+      "image": "banners/banner-3.svg",
+      "start": "2025-01-01",
+      "end": "2030-12-31",
+      "visible": true,
+      "views": 0
+    }
+  ],
+  "terms": [
+    {
+      "id": 3,
+      "type": "PERSONAL_PRIVACY",
+      "contents": "1. 처리 목적\n문의 답변과 신청 내용 확인에 필요한 범위에서만 개인정보를 처리하는 상황을 가정합니다.\n2. 처리 항목과 보유 기간\n이름, 연락처, 문의 내용을 예로 들었습니다. 보유 기간은 업무별 표로 안내합니다.\n3. 제3자 제공\n정보주체가 동의했거나 법률에 근거가 있는 때만 제공하는 구성을 보여 줍니다.\n4. 정보주체의 권리\n열람, 정정, 삭제, 처리정지를 요청하는 방법을 안내하는 자리입니다.\n5. 안전성 확보 조치\n접근 권한 관리, 암호화, 접속 기록 보관을 설명하는 자리입니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-3.svg",
+      "memo": "‘안전성 확보 조치’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 2,
+      "type": "PERSONAL_PRIVACY",
+      "contents": "1. 처리 목적\n문의 답변과 신청 내용 확인에 필요한 범위에서만 개인정보를 처리하는 상황을 가정합니다.\n2. 처리 항목과 보유 기간\n이름, 연락처, 문의 내용을 예로 들었습니다. 보유 기간은 업무별 표로 안내합니다.\n3. 제3자 제공\n정보주체가 동의했거나 법률에 근거가 있는 때만 제공하는 구성을 보여 줍니다.\n4. 정보주체의 권리\n열람, 정정, 삭제, 처리정지를 요청하는 방법을 안내하는 자리입니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-2.svg",
+      "memo": "‘정보주체의 권리’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 1,
+      "type": "PERSONAL_PRIVACY",
+      "contents": "1. 처리 목적\n문의 답변과 신청 내용 확인에 필요한 범위에서만 개인정보를 처리하는 상황을 가정합니다.\n2. 처리 항목과 보유 기간\n이름, 연락처, 문의 내용을 예로 들었습니다. 보유 기간은 업무별 표로 안내합니다.\n3. 제3자 제공\n정보주체가 동의했거나 법률에 근거가 있는 때만 제공하는 구성을 보여 줍니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    },
+    {
+      "id": 103,
+      "type": "CUSTOMER_PRIVACY",
+      "contents": "1. 고객정보의 범위\n상담과 계약 과정에서 다루는 정보를 항목별로 나누어 안내하는 자리입니다.\n2. 이용 목적\n본인 확인, 계약 관리, 사후 안내를 예로 들었습니다.\n3. 그룹사 제공 기준\n제공 대상, 항목, 목적을 표로 안내하는 자리입니다.\n4. 고객의 선택권\n정보 제공에 동의하거나 동의를 거두는 절차를 안내하는 자리입니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-103.svg",
+      "memo": "‘고객의 선택권’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 102,
+      "type": "CUSTOMER_PRIVACY",
+      "contents": "1. 고객정보의 범위\n상담과 계약 과정에서 다루는 정보를 항목별로 나누어 안내하는 자리입니다.\n2. 이용 목적\n본인 확인, 계약 관리, 사후 안내를 예로 들었습니다.\n3. 그룹사 제공 기준\n제공 대상, 항목, 목적을 표로 안내하는 자리입니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-102.svg",
+      "memo": "‘그룹사 제공 기준’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 101,
+      "type": "CUSTOMER_PRIVACY",
+      "contents": "1. 고객정보의 범위\n상담과 계약 과정에서 다루는 정보를 항목별로 나누어 안내하는 자리입니다.\n2. 이용 목적\n본인 확인, 계약 관리, 사후 안내를 예로 들었습니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    },
+    {
+      "id": 203,
+      "type": "CREDIT_USE_DISCLOSURE",
+      "contents": "1. 신용정보 관리 원칙\n필요한 정보만 모으고 정해진 목적에만 쓴다는 원칙을 설명하는 자리입니다.\n2. 수집하는 신용정보\n식별 정보와 거래 정보를 나누어 예시로 보여 줍니다.\n3. 제공 대상과 목적\n제공받는 기관의 종류와 이용 목적을 안내하는 자리입니다.\n4. 신용정보주체의 권리\n이용·제공 사실 조회와 정정 청구 방법을 안내하는 자리입니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-203.svg",
+      "memo": "‘신용정보주체의 권리’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 202,
+      "type": "CREDIT_USE_DISCLOSURE",
+      "contents": "1. 신용정보 관리 원칙\n필요한 정보만 모으고 정해진 목적에만 쓴다는 원칙을 설명하는 자리입니다.\n2. 수집하는 신용정보\n식별 정보와 거래 정보를 나누어 예시로 보여 줍니다.\n3. 제공 대상과 목적\n제공받는 기관의 종류와 이용 목적을 안내하는 자리입니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-202.svg",
+      "memo": "‘제공 대상과 목적’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 201,
+      "type": "CREDIT_USE_DISCLOSURE",
+      "contents": "1. 신용정보 관리 원칙\n필요한 정보만 모으고 정해진 목적에만 쓴다는 원칙을 설명하는 자리입니다.\n2. 수집하는 신용정보\n식별 정보와 거래 정보를 나누어 예시로 보여 줍니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    },
+    {
+      "id": 303,
+      "type": "CCTV_PRIVACY",
+      "contents": "1. 설치 목적\n시설 안전과 화재 예방을 설치 목적으로 가정합니다.\n2. 설치 위치와 촬영 범위\n출입구, 승강기 앞, 주차장을 예로 들었습니다.\n3. 보관 기간과 파기\n보관 기간이 지난 영상을 자동으로 지우는 절차를 보여 줍니다.\n4. 영상 열람 절차\n신청서 접수, 본인 확인, 열람 순서로 안내하는 자리입니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-303.svg",
+      "memo": "‘영상 열람 절차’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 302,
+      "type": "CCTV_PRIVACY",
+      "contents": "1. 설치 목적\n시설 안전과 화재 예방을 설치 목적으로 가정합니다.\n2. 설치 위치와 촬영 범위\n출입구, 승강기 앞, 주차장을 예로 들었습니다.\n3. 보관 기간과 파기\n보관 기간이 지난 영상을 자동으로 지우는 절차를 보여 줍니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-302.svg",
+      "memo": "‘보관 기간과 파기’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 301,
+      "type": "CCTV_PRIVACY",
+      "contents": "1. 설치 목적\n시설 안전과 화재 예방을 설치 목적으로 가정합니다.\n2. 설치 위치와 촬영 범위\n출입구, 승강기 앞, 주차장을 예로 들었습니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    },
+    {
+      "id": 403,
+      "type": "FINANCIAL_CONSUMER_PROTECTION_CHARTER",
+      "contents": "1. 헌장의 취지\n고객의 입장에서 듣고 설명한다는 약속을 담는 자리입니다.\n2. 고객과의 약속\n이해하기 쉬운 말로 설명하고, 약속한 기한을 지키며, 불편을 끝까지 확인합니다.\n3. 행동 원칙\n정확한 정보 제공, 공정한 응대, 고객 자산 보호를 원칙의 예로 들었습니다.\n4. 의견 반영\n고객 의견을 업무 개선에 반영하는 과정을 소개하는 자리입니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-403.svg",
+      "memo": "‘의견 반영’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 402,
+      "type": "FINANCIAL_CONSUMER_PROTECTION_CHARTER",
+      "contents": "1. 헌장의 취지\n고객의 입장에서 듣고 설명한다는 약속을 담는 자리입니다.\n2. 고객과의 약속\n이해하기 쉬운 말로 설명하고, 약속한 기한을 지키며, 불편을 끝까지 확인합니다.\n3. 행동 원칙\n정확한 정보 제공, 공정한 응대, 고객 자산 보호를 원칙의 예로 들었습니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-402.svg",
+      "memo": "‘행동 원칙’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 401,
+      "type": "FINANCIAL_CONSUMER_PROTECTION_CHARTER",
+      "contents": "1. 헌장의 취지\n고객의 입장에서 듣고 설명한다는 약속을 담는 자리입니다.\n2. 고객과의 약속\n이해하기 쉬운 말로 설명하고, 약속한 기한을 지키며, 불편을 끝까지 확인합니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    },
+    {
+      "id": 503,
+      "type": "FINANCIAL_CONSUMER_PROTECTION_GUIDE",
+      "contents": "1. 금융소비자의 권리\n설명을 요구할 권리와 자료 열람을 요청할 권리를 안내하는 자리입니다.\n2. 상품 가입 전 확인 사항\n계약 구조, 비용, 해지 조건을 먼저 확인하도록 안내합니다.\n3. 민원 신청 방법\n접수, 확인, 답변의 세 단계로 나누어 안내하는 자리입니다.\n4. 분쟁 조정 안내\n민원 결과에 동의하지 않을 때 이용할 수 있는 절차를 안내하는 자리입니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-503.svg",
+      "memo": "‘분쟁 조정 안내’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 502,
+      "type": "FINANCIAL_CONSUMER_PROTECTION_GUIDE",
+      "contents": "1. 금융소비자의 권리\n설명을 요구할 권리와 자료 열람을 요청할 권리를 안내하는 자리입니다.\n2. 상품 가입 전 확인 사항\n계약 구조, 비용, 해지 조건을 먼저 확인하도록 안내합니다.\n3. 민원 신청 방법\n접수, 확인, 답변의 세 단계로 나누어 안내하는 자리입니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-502.svg",
+      "memo": "‘민원 신청 방법’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 501,
+      "type": "FINANCIAL_CONSUMER_PROTECTION_GUIDE",
+      "contents": "1. 금융소비자의 권리\n설명을 요구할 권리와 자료 열람을 요청할 권리를 안내하는 자리입니다.\n2. 상품 가입 전 확인 사항\n계약 구조, 비용, 해지 조건을 먼저 확인하도록 안내합니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    },
+    {
+      "id": 603,
+      "type": "INFORMATION_BARRIER_POLICY",
+      "contents": "1. 정책의 목적\n업무 사이의 이해상충을 막기 위해 정보 교류를 제한하는 목적을 설명합니다.\n2. 차단 대상 정보\n아직 공개하지 않은 거래 정보와 고객 자산 정보를 예로 들었습니다.\n3. 차단 방법\n사무 공간, 전산 권한, 회의 참석을 나누어 관리하는 방식을 보여 줍니다.\n4. 예외 교류와 기록\n예외가 필요할 때 승인을 받고 기록을 남기는 절차를 안내합니다.",
+      "applies": "2026-10-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-603.svg",
+      "memo": "‘예외 교류와 기록’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 602,
+      "type": "INFORMATION_BARRIER_POLICY",
+      "contents": "1. 정책의 목적\n업무 사이의 이해상충을 막기 위해 정보 교류를 제한하는 목적을 설명합니다.\n2. 차단 대상 정보\n아직 공개하지 않은 거래 정보와 고객 자산 정보를 예로 들었습니다.\n3. 차단 방법\n사무 공간, 전산 권한, 회의 참석을 나누어 관리하는 방식을 보여 줍니다.",
+      "applies": "2025-07-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "banners/comparison-602.svg",
+      "memo": "‘차단 방법’ 항목을 추가했습니다. (예시)"
+    },
+    {
+      "id": 601,
+      "type": "INFORMATION_BARRIER_POLICY",
+      "contents": "1. 정책의 목적\n업무 사이의 이해상충을 막기 위해 정보 교류를 제한하는 목적을 설명합니다.\n2. 차단 대상 정보\n아직 공개하지 않은 거래 정보와 고객 자산 정보를 예로 들었습니다.",
+      "applies": "2024-03-01",
+      "views": 0,
+      "visible": true,
+      "comparison": "",
+      "memo": ""
+    }
+  ],
+  "termNames": {
+    "PERSONAL_PRIVACY": "개인정보처리방침",
+    "CUSTOMER_PRIVACY": "고객정보취급방침",
+    "CREDIT_USE_DISCLOSURE": "신용정보활용체제공시",
+    "CCTV_PRIVACY": "고정형 영상처리기기 운영 관리 방침",
+    "FINANCIAL_CONSUMER_PROTECTION_CHARTER": "금융소비자중심헌장",
+    "FINANCIAL_CONSUMER_PROTECTION_GUIDE": "금융소비자보호 안내",
+    "INFORMATION_BARRIER_POLICY": "정보교류차단 정책"
+  },
+  "faqMenus": [
+    {
+      "id": 1,
+      "name": "부동산신탁"
+    },
+    {
+      "id": 2,
+      "name": "토지신탁"
+    },
+    {
+      "id": 3,
+      "name": "담보신탁"
+    },
+    {
+      "id": 4,
+      "name": "분양관리신탁"
+    },
+    {
+      "id": 5,
+      "name": "관리·처분신탁"
+    },
+    {
+      "id": 6,
+      "name": "대리사무"
+    }
+  ],
+  "faqItems": [
+    {
+      "id": 1,
+      "menuId": 1,
+      "question": "부동산신탁이란 무엇인가요?",
+      "answer": "부동산 소유자(위탁자)가 부동산을 신탁회사(수탁자)에 맡기면, 신탁회사가 신탁 목적에 따라 관리·개발·처분하고 그 수익을 수익자에게 돌려주는 제도입니다.",
+      "visible": true
+    },
+    {
+      "id": 2,
+      "menuId": 1,
+      "question": "어떤 신탁 상품이 있나요?",
+      "answer": "토지신탁, 관리형 토지신탁, 담보신탁, 분양관리신탁, 관리신탁, 처분신탁이 있으며 대리사무와 컨설팅도 제공합니다. 자세한 내용은 신탁업무안내에서 볼 수 있습니다.",
+      "visible": true
+    },
+    {
+      "id": 3,
+      "menuId": 1,
+      "question": "컨설팅은 어떤 도움을 주나요?",
+      "answer": "의뢰한 부동산의 특성을 조사·분석해 개발 또는 이용 방안을 도출하고, 기획·금융·사업시행 방안까지 함께 검토합니다.",
+      "visible": true
+    },
+    {
+      "id": 4,
+      "menuId": 2,
+      "question": "토지신탁은 어떤 경우에 이용하나요?",
+      "answer": "개발 시행능력이나 건설자금이 부족한 토지소유자가 사업부지를 맡기면, 신탁회사가 계획 수립·자금 조달·공사관리·분양과 임대를 수행하고 수익을 돌려드립니다.",
+      "visible": true
+    },
+    {
+      "id": 5,
+      "menuId": 2,
+      "question": "관리형 토지신탁은 무엇이 다른가요?",
+      "answer": "신탁회사는 사업주체로서 분양계약과 자금 입출금 등의 관리업무를 맡고, 사업비 조달과 인허가·분양 등의 실무는 위탁자와 시공사가 자기 책임으로 수행합니다.",
+      "visible": true
+    },
+    {
+      "id": 6,
+      "menuId": 2,
+      "question": "상담할 때 어떤 서류가 필요한가요?",
+      "answer": "토지신탁신청서, 토지·건물 등기부등본, 토지 및 건축물 대장, 토지이용계획 확인서와 기타 참고서류를 준비합니다.",
+      "visible": true
+    },
+    {
+      "id": 7,
+      "menuId": 3,
+      "question": "담보신탁은 어떤 상품인가요?",
+      "answer": "저당권을 설정하는 대신 부동산을 신탁회사에 신탁하고, 교부받은 수익권증서를 금융기관에 제시해 대출을 받는 제도입니다.",
+      "visible": true
+    },
+    {
+      "id": 8,
+      "menuId": 3,
+      "question": "대출금을 갚지 못하면 어떻게 되나요?",
+      "answer": "법원경매가 아니라 신탁회사의 공매로 처분합니다. 공매물건은 매각 및 공매물건에서 볼 수 있습니다.",
+      "visible": true
+    },
+    {
+      "id": 9,
+      "menuId": 4,
+      "question": "분양관리신탁은 누구를 보호하나요?",
+      "answer": "「건축물의 분양에 관한 법률」에 따라 선분양하는 건축물의 사업부지 소유권과 분양대금을 신탁회사가 보관·집행하여 분양받는 분을 보호합니다.",
+      "visible": true
+    },
+    {
+      "id": 10,
+      "menuId": 4,
+      "question": "이중분양을 막을 수 있나요?",
+      "answer": "신탁회사가 사업부지와 분양대금을 관리하므로 이중분양계약과 같은 분양사고를 방지하고 사업 안정성을 높일 수 있습니다.",
+      "visible": true
+    },
+    {
+      "id": 11,
+      "menuId": 5,
+      "question": "갑종과 을종 관리신탁의 차이는 무엇인가요?",
+      "answer": "갑종은 개량·보존·임대 등 신탁부동산 관리업무 일체를, 을종은 신탁부동산의 소유권 관리만 수행합니다.",
+      "visible": true
+    },
+    {
+      "id": 12,
+      "menuId": 5,
+      "question": "처분신탁은 일반 중개와 무엇이 다른가요?",
+      "answer": "소유권을 신탁회사에 이전한 뒤 처분합니다. 처분 전까지 재산권을 안전하게 유지하고 신탁회사가 매도자가 됩니다.",
+      "visible": true
+    },
+    {
+      "id": 13,
+      "menuId": 6,
+      "question": "대리사무의 업무 범위는 어디까지인가요?",
+      "answer": "신탁회사가 고객을 대신해 사업계획 수립, 토지매입과 자금조달, 인허가, 분양 및 자금관리 등 부동산 사업 전반의 업무를 수행합니다.",
+      "visible": true
+    }
+  ],
+  "logs": [
+    {
+      "at": "2026-12-21 10:42",
+      "actor": "시연 관리자",
+      "message": "매각 및 공매 물건 등록"
+    },
+    {
+      "at": "2026-12-20 15:23",
+      "actor": "시연 관리자",
+      "message": "회사소식 수정"
+    }
+  ]
+}

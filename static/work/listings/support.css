@@ -1,0 +1,540 @@
+.support {
+  --support-error: #a3281b;
+  --support-edge: color-mix(in srgb, var(--muted) 65%, var(--paper));
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.support,
+.support * {
+  box-sizing: border-box;
+}
+.support :where(h2, h3, p, ul, ol, dl, dd) {
+  margin: 0;
+  padding: 0;
+}
+.support :where(ul, ol) {
+  list-style: none;
+}
+.support [hidden] {
+  display: none;
+}
+.support h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.support h3 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.support :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.support-intro {
+  max-width: 44em;
+  margin-bottom: 48px;
+  font-size: 18px;
+  text-wrap: pretty;
+}
+
+/* 버튼 */
+.support-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 24px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+}
+.support-button:hover {
+  background: color-mix(in srgb, var(--accent) 86%, #000);
+}
+.support-button-plain {
+  border-color: var(--support-edge);
+  background: transparent;
+  color: var(--ink);
+}
+.support-button-plain:hover {
+  border-color: var(--ink);
+  background: var(--pale);
+}
+.support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+/* 안내 */
+.support-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 20px 40px;
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+}
+.support-section + .support-actions {
+  margin-top: 0;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+.support-list > div {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 4px 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.support-section .support-list > div:first-child {
+  padding-top: 2px;
+}
+.support-section .support-list > div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.support-list dt {
+  font-weight: 600;
+}
+.support-list dd {
+  color: var(--muted);
+}
+.support-bullets {
+  display: grid;
+  gap: 10px;
+}
+.support-bullets a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.support-bullets li {
+  position: relative;
+  padding-left: 16px;
+}
+.support-bullets li::before {
+  position: absolute;
+  top: 0.8em;
+  left: 2px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+  content: '';
+}
+.support-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 28px 24px;
+  counter-reset: support-step;
+}
+.support-steps li {
+  counter-increment: support-step;
+}
+.support-steps h3::before {
+  margin-right: 8px;
+  color: var(--accent);
+  content: counter(support-step);
+}
+.support-steps p {
+  margin-top: 6px;
+  color: var(--muted);
+}
+.support-steps .support-time {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* 자주 묻는 질문 */
+.support-faq-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+.support-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.support-tabs button {
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.support-tabs button:hover {
+  color: var(--ink);
+}
+.support-tabs button[aria-pressed='true'] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+.support .support-search {
+  flex: 0 1 320px;
+}
+.support-count {
+  margin: 28px 0 12px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.support-faqs {
+  border-top: 1px solid var(--ink);
+}
+.support-faqs details {
+  border-bottom: 1px solid var(--line);
+}
+.support-faqs summary {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr) 20px;
+  gap: 4px 24px;
+  align-items: center;
+  padding: 20px 4px;
+  list-style: none;
+  cursor: pointer;
+}
+.support-faqs summary::-webkit-details-marker {
+  display: none;
+}
+.support-faqs summary:hover .support-question {
+  color: var(--accent);
+}
+.support-faq-menu {
+  color: var(--muted);
+  font-size: 15px;
+}
+.support-question {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.support-faqs svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+.support-faqs details[open] svg {
+  transform: rotate(180deg);
+}
+.support-answer {
+  padding: 4px 48px 28px 168px;
+  color: var(--muted);
+  white-space: pre-line;
+}
+.support-empty {
+  padding: 48px 0;
+  color: var(--muted);
+  text-align: center;
+}
+.support-empty button {
+  margin-top: 16px;
+}
+.support-next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-top: 40px;
+  padding: 24px 28px;
+  background: var(--pale);
+}
+
+/* 작성과 조회 */
+.support-form {
+  scroll-margin-top: 100px;
+}
+.support-form-title {
+  padding-top: 48px;
+  border-top: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+.support-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  padding: 20px 24px;
+  background: var(--pale);
+}
+.support-notice p {
+  flex: 1 1 320px;
+}
+.support-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 8px 40px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.support-label {
+  padding-top: 10px;
+  font-weight: 600;
+}
+.support-label small {
+  margin-left: 4px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+.support-control {
+  min-width: 0;
+}
+.support :is(input:not([type='radio'], [type='checkbox']), select, textarea) {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--support-edge);
+  border-radius: 4px;
+  background-color: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+.support-control > :is(select, [type='number'], [type='date']) {
+  max-width: 420px;
+}
+.support textarea {
+  display: block;
+  resize: vertical;
+}
+.support ::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.support :is(input, select, textarea)[aria-invalid='true'] {
+  border-color: var(--support-error);
+}
+.support-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+.support-options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  cursor: pointer;
+}
+.support-options input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.support-period {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.support .support-period input {
+  flex: 0 1 200px;
+}
+.support-ranges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.support-ranges button {
+  min-width: 64px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+.support-ranges button:hover {
+  border-color: var(--ink);
+}
+.support-length,
+.support-hint {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.support-length {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.support-error {
+  margin-top: 6px;
+  color: var(--support-error);
+  font-size: 15px;
+  font-weight: 600;
+}
+.support-result {
+  scroll-margin-top: 100px;
+}
+.support-result:focus {
+  outline: none;
+}
+.support-form + .support-result {
+  margin: 48px 0;
+}
+.support-form[hidden] + .support-result {
+  margin-top: 0;
+}
+.support-result h2 + p {
+  margin: 8px 0 24px;
+  color: var(--muted);
+}
+.support-result > .support-list {
+  border-top: 1px solid var(--ink);
+}
+.support-result > h3 {
+  margin: 32px 0 12px;
+}
+.support-records {
+  border-top: 1px solid var(--ink);
+}
+.support-records li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 8px 40px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+.support-records li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.support-records .support-list > div {
+  padding: 3px 0;
+  border: 0;
+}
+.support-form ~ .support-section {
+  margin-top: 48px;
+}
+
+/* 활용 상담 */
+.support-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 32px 56px;
+  align-items: center;
+  margin-bottom: 64px;
+}
+.support-lead h2 {
+  font-size: 32px;
+}
+.support-lead p {
+  margin: 16px 0 28px;
+  color: var(--muted);
+  font-size: 18px;
+}
+.support-lead img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .support-faqs svg {
+    transition: transform 0.16s ease-out;
+  }
+}
+
+@media (max-width: 760px) {
+  .support h2 {
+    font-size: 22px;
+  }
+  .support-intro {
+    margin-bottom: 36px;
+    font-size: 17px;
+  }
+  .support-section,
+  .support-field,
+  .support-records li,
+  .support-lead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .support-section {
+    padding: 36px 0;
+  }
+  .support-label {
+    padding-top: 0;
+  }
+  .support-list > div {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 4px 16px;
+  }
+  .support-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .support-notice,
+  .support-next {
+    padding: 18px;
+  }
+  .support-notice p {
+    flex-basis: 100%;
+  }
+  .support .support-search {
+    flex: 1 1 100%;
+  }
+  .support .support-period input {
+    flex: 1 1 150px;
+  }
+  @media (max-width: 460px) {
+    .support .support-period input {
+      flex-basis: 100%;
+    }
+    .support-period span {
+      display: none;
+    }
+  }
+  .support-faqs summary {
+    grid-template-columns: minmax(0, 1fr) 20px;
+    padding: 18px 0;
+  }
+  .support-faq-menu {
+    grid-column: 1 / -1;
+  }
+  .support-answer {
+    padding: 0 0 24px;
+  }
+  .support-form > .support-actions .support-button {
+    width: 100%;
+  }
+  .support-lead {
+    margin-bottom: 40px;
+  }
+  .support-lead h2 {
+    font-size: 26px;
+  }
+  .support-lead p {
+    font-size: 17px;
+  }
+}

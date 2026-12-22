@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" font-family="sans-serif"><rect width="800" height="600" fill="#fff"/><path d="M400 80V560M40 130H760" stroke="#ccc"/>
+    <text x="40" y="50" font-size="24" font-weight="700">신구대비표 (예시)</text>
+    <text x="40" y="110" font-size="20" font-weight="700">변경 전</text><text x="40" y="165" font-size="18" fill="#444">1. 신용정보 관리 원칙</text><text x="40" y="210" font-size="18" fill="#444">2. 수집하는 신용정보</text><text x="430" y="110" font-size="20" font-weight="700">변경 후</text><text x="430" y="165" font-size="18" fill="#444">1. 신용정보 관리 원칙</text><text x="430" y="210" font-size="18" fill="#444">2. 수집하는 신용정보</text><text x="430" y="255" font-size="18" fill="#4377ff">3. 제공 대상과 목적</text></svg>

@@ -1,0 +1,848 @@
+.guide {
+  container-type: inline-size;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.guide :is(h2, h3, p, ul, ol, dl, dd, figure) {
+  margin: 0;
+}
+.guide :is(ul, ol) {
+  padding: 0;
+  list-style: none;
+}
+.guide h2 {
+  font-size: 24px;
+  line-height: 1.4;
+  letter-spacing: -0.04em;
+}
+.guide h3 {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.guide svg {
+  display: block;
+  stroke: none;
+}
+.guide a:focus-visible,
+.guide button:focus-visible,
+.guide summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* 도입과 섹션 */
+.guide .g-lead {
+  padding-bottom: 40px;
+}
+.guide .g-lead > p {
+  max-width: 760px;
+  font-size: 20px;
+  line-height: 1.7;
+}
+.guide .g-lead dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 32px;
+  background: var(--pale);
+}
+.guide .g-lead dl div {
+  padding: 20px 24px;
+}
+.guide .g-lead dl div + div {
+  border-left: 1px solid var(--line);
+}
+.guide dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+.guide .g-lead dd {
+  font-weight: 700;
+}
+.guide .g-section {
+  display: grid;
+  grid-template-columns: minmax(170px, 0.28fr) minmax(0, 1fr);
+  gap: 24px 40px;
+  padding: 44px 0;
+  border-top: 1px solid var(--line);
+}
+.guide .g-head p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.guide .g-body {
+  min-width: 0;
+}
+.guide .g-body > * + * {
+  margin-top: 20px;
+}
+.guide .g-list li {
+  position: relative;
+  padding: 4px 0 4px 16px;
+}
+.guide .g-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 16px;
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+}
+.guide .g-sample {
+  color: var(--muted);
+  font-size: 14px;
+}
+.guide > .g-sample {
+  margin-bottom: 32px;
+}
+.guide .g-sample b {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 8px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+}
+.guide .g-note {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* 관계도 */
+.guide .g-diagram {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+.guide .g-diagram svg {
+  width: 100%;
+  height: auto;
+}
+.guide .g-diagram .box {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.guide .g-diagram text {
+  fill: var(--ink);
+  text-anchor: middle;
+}
+.guide .g-diagram .name {
+  font-size: 16px;
+  font-weight: 700;
+}
+.guide .g-diagram .role {
+  fill: var(--muted);
+  font-size: 13px;
+}
+.guide .g-diagram .is-main .box {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+.guide .g-diagram .is-main text {
+  fill: #fff;
+}
+.guide .g-diagram .line {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.4;
+}
+.guide .g-diagram .tip {
+  fill: var(--muted);
+}
+.guide .g-diagram .badge {
+  fill: var(--paper);
+  stroke: var(--accent);
+  stroke-width: 1.4;
+}
+.guide .g-diagram .number {
+  fill: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+.guide .g-diagram ol {
+  counter-reset: item;
+}
+.guide .g-diagram li {
+  counter-increment: item;
+  position: relative;
+  padding: 10px 0 10px 36px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.guide .g-diagram li + li {
+  border-top: 1px solid var(--line);
+}
+.guide .g-diagram li::before {
+  content: counter(item);
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 23px;
+  height: 23px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 21px;
+  text-align: center;
+}
+.guide .g-diagram li span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* 절차 */
+.guide .g-steps {
+  counter-reset: step;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+.guide .g-steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 44px 16px 0 0;
+}
+.guide .g-steps li::before {
+  content: counter(step);
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 30px;
+  text-align: center;
+}
+.guide .g-steps li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 30px;
+  right: 0;
+  top: 15px;
+  border-top: 1px solid var(--line);
+}
+.guide .g-steps p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* 표와 막대 */
+.guide .g-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.guide .g-table caption {
+  padding-bottom: 12px;
+  color: var(--muted);
+  text-align: left;
+}
+.guide .g-table :is(th, td) {
+  padding: 13px 14px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.guide .g-table thead th {
+  border-top: 2px solid var(--ink);
+  background: var(--pale);
+  font-size: 14px;
+}
+.guide .g-table a,
+.guide .g-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.guide .g-bars div {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  padding: 9px 0;
+}
+.guide .g-bars dt {
+  color: var(--ink);
+}
+.guide .g-bars dd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 110px;
+  gap: 16px;
+  align-items: center;
+  font-size: 14px;
+}
+.guide .g-bars span {
+  text-align: right;
+}
+.guide .g-bars svg {
+  width: 100%;
+  height: 16px;
+}
+.guide .g-bars .track {
+  fill: var(--pale);
+}
+.guide .g-bars .bar {
+  fill: var(--muted);
+  opacity: 0.55;
+}
+.guide .is-strong .bar {
+  fill: var(--accent);
+  opacity: 1;
+}
+.guide .is-strong :is(dt, span) {
+  font-weight: 700;
+}
+
+/* 비교와 구분 */
+.guide .g-ledger {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.guide .g-ledger div {
+  padding: 22px 18px;
+  border: 1px solid var(--accent);
+}
+.guide .g-ledger div:first-child {
+  border: 1px dashed var(--muted);
+}
+.guide .g-ledger :is(b, span) {
+  display: block;
+}
+.guide .g-ledger span {
+  color: var(--muted);
+  font-size: 14px;
+}
+.guide :is(.g-pair, .g-branch) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.guide .g-branch > div {
+  padding-top: 16px;
+  border-top: 3px solid var(--accent);
+}
+.guide .g-branch > div + div {
+  border-color: var(--muted);
+}
+.guide .g-branch li {
+  position: relative;
+  padding: 10px 0 10px 24px;
+}
+.guide .g-branch li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 19px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+.guide .g-branch li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 28px;
+  bottom: -19px;
+  border-left: 1px solid var(--muted);
+}
+
+/* 질문과 다음 단계 */
+.guide .g-faq details {
+  border-bottom: 1px solid var(--line);
+}
+.guide .g-faq details:first-child {
+  border-top: 1px solid var(--line);
+}
+.guide .g-faq summary {
+  position: relative;
+  padding: 16px 40px 16px 0;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+.guide .g-faq summary::-webkit-details-marker {
+  display: none;
+}
+.guide .g-faq summary::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  top: 24px;
+  width: 8px;
+  height: 8px;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.guide .g-faq [open] summary::after {
+  top: 28px;
+  transform: rotate(225deg);
+}
+.guide .g-faq summary span {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+.guide .g-faq details > :is(p, ul) {
+  padding: 0 40px 18px 0;
+}
+.guide .g-next {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  padding: 28px 32px;
+  background: var(--pale);
+}
+.guide .g-next > div {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+.guide .g-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 24px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.guide .g-button:hover {
+  background: var(--ink);
+}
+
+/* 회사 */
+.guide .g-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+}
+.guide .g-tabs a {
+  margin-bottom: -1px;
+  padding: 13px 4px;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+.guide .g-tabs a:is(:hover, [aria-current]) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.guide .g-photo {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding-bottom: 44px;
+}
+.guide .g-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.guide .g-photo p {
+  margin-top: 16px;
+}
+.guide .g-facts div {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.guide .g-values {
+  counter-reset: value;
+}
+.guide .g-values li {
+  counter-increment: value;
+  position: relative;
+  padding: 0 0 26px 52px;
+}
+.guide .g-values li::before {
+  content: counter(value);
+  position: absolute;
+  left: 0;
+  top: -5px;
+  color: var(--accent);
+  font-size: 26px;
+  font-weight: 700;
+}
+.guide .g-values span {
+  color: var(--muted);
+  font-size: 14px;
+}
+.guide .g-timeline {
+  margin-bottom: 40px;
+}
+.guide .g-timeline li:has(h2) {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 40px;
+}
+.guide .g-timeline .g-list {
+  position: relative;
+  padding: 0 0 32px 32px;
+  border-left: 1px solid var(--line);
+}
+.guide .g-timeline .g-list::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 12px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.guide .g-org {
+  margin-bottom: 48px;
+}
+.guide .g-org-top {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  padding-bottom: 32px;
+}
+.guide .g-org-top::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--muted);
+}
+.guide .g-org-top > * {
+  position: relative;
+  width: 180px;
+  padding: 12px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  text-align: center;
+}
+.guide .g-org-top b:last-child {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+.guide .g-org-top span {
+  justify-self: start;
+  width: min(132px, calc(50% - 24px));
+  padding-inline: 8px;
+  margin-left: calc(50% + 24px);
+  border: 1px dashed var(--muted);
+}
+.guide .g-org-top span::before {
+  content: '';
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  width: 24px;
+  border-top: 1px dashed var(--muted);
+}
+.guide .g-org > ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--muted);
+}
+.guide .g-org > ul > li {
+  padding: 16px;
+  background: var(--pale);
+}
+.guide .g-org > ul > li > :is(b, span) {
+  display: block;
+}
+.guide .g-org > ul > li > span {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.guide .g-status {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 40px;
+  padding: 24px;
+  background: var(--pale);
+}
+.guide .g-status span {
+  color: var(--muted);
+}
+
+/* 약도 */
+.guide .g-location {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 36px;
+  margin-bottom: 44px;
+}
+.guide .g-map {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+}
+.guide .g-map .land {
+  fill: var(--pale);
+}
+.guide .g-map .road {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 34;
+}
+.guide .g-map .lane {
+  fill: none;
+  stroke: var(--line);
+  stroke-dasharray: 8 8;
+}
+.guide .g-map .block {
+  fill: var(--line);
+  opacity: 0.6;
+}
+.guide .g-map .park {
+  fill: #dce8d9;
+}
+.guide .g-map .trees {
+  fill: #a9c4a5;
+}
+.guide .g-map .path {
+  display: none;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 5;
+  stroke-linejoin: round;
+}
+.guide .g-map[data-route='subway'] .subway,
+.guide .g-map[data-route='bus'] .bus,
+.guide .g-map[data-route='car'] .car {
+  display: block;
+}
+.guide .g-map .office {
+  fill: var(--accent);
+}
+.guide .g-map .stop {
+  fill: var(--ink);
+}
+.guide .g-map text {
+  fill: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+.guide .g-map :is(.office-label, .stop-label) {
+  fill: #fff;
+}
+.guide .g-map .office-label {
+  font-size: 22px;
+}
+.guide .g-modes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 24px;
+  border: 1px solid var(--line);
+}
+.guide .g-modes button {
+  min-height: 46px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+.guide .g-modes [aria-pressed='true'] {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+.guide .g-route ol {
+  margin: 10px 0;
+  padding-left: 20px;
+  list-style: decimal;
+}
+.guide .g-route li {
+  padding: 4px 0;
+}
+.guide .g-route p {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* 관련 기관 */
+.guide .g-agencies li {
+  border-bottom: 1px solid var(--line);
+}
+.guide .g-agencies li:first-child {
+  border-top: 1px solid var(--line);
+}
+.guide .g-agencies a {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr) auto;
+  gap: 2px 20px;
+  padding: 16px 4px;
+  color: inherit;
+  text-decoration: none;
+}
+.guide .g-agencies a:hover {
+  background: var(--pale);
+}
+.guide .g-agencies small {
+  grid-area: 2 / 1 / 3 / 3;
+  color: var(--muted);
+  font-size: 13px;
+}
+.guide .g-agencies em {
+  grid-area: 1 / 3 / 3 / 4;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  font-size: 13px;
+  font-style: normal;
+}
+.guide .g-agencies em svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+.guide .g-agencies i {
+  font-style: normal;
+}
+
+@container (max-width: 860px) {
+  .guide .g-section {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 36px 0;
+  }
+  .guide .g-org > ul {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@container (max-width: 640px) {
+  .guide h2 {
+    font-size: 21px;
+  }
+  .guide .g-lead > p {
+    font-size: 17px;
+  }
+  .guide .g-lead dl,
+  .guide .g-diagram,
+  .guide .g-photo,
+  .guide .g-location {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .guide .g-lead dl {
+    gap: 0;
+  }
+  .guide .g-lead dl div {
+    display: grid;
+    grid-template-columns: 108px 1fr;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  .guide .g-lead dl div + div {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+  .guide .g-steps {
+    grid-auto-flow: row;
+  }
+  .guide .g-steps li {
+    padding: 2px 0 22px 46px;
+  }
+  .guide .g-steps li:not(:last-child)::after {
+    left: 15px;
+    right: auto;
+    top: 30px;
+    bottom: 0;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+  .guide .g-table {
+    font-size: 14px;
+  }
+  .guide .g-table :is(th, td) {
+    padding: 11px 8px;
+  }
+  .guide .g-bars div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+  .guide .g-bars dd {
+    grid-template-columns: minmax(0, 1fr) 92px;
+  }
+  .guide :is(.g-pair, .g-branch, .g-ledger) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .guide .g-next {
+    display: grid;
+    padding: 22px 20px;
+  }
+  .guide .g-next > div {
+    flex-flow: row wrap;
+  }
+  .guide .g-facts div {
+    grid-template-columns: 96px 1fr;
+  }
+  .guide .g-timeline li:has(h2) {
+    grid-template-columns: 56px 1fr;
+    gap: 20px;
+  }
+  .guide .g-timeline .g-list {
+    padding-left: 22px;
+  }
+  .guide .g-org > ul {
+    gap: 10px;
+  }
+  .guide .g-org > ul > li {
+    padding: 12px;
+  }
+  .guide .g-agencies a {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .guide .g-agencies a > :is(strong, span) {
+    grid-column: 1;
+  }
+  .guide .g-agencies small {
+    grid-area: auto / 1;
+  }
+  .guide .g-agencies em {
+    grid-area: 1 / 2 / 4 / 3;
+  }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ .Title }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:image" content="{{ .Params.image | relURL }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/images/work/editions.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/pretendard/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+  {{ $sheet := slice (resources.Get "css/tokens.css") (resources.Get "css/main.css") (resources.Get "css/portfolio.css") | resources.Concat "css/showcase.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $sheet.RelPermalink }}" integrity="{{ $sheet.Data.Integrity }}">
+  {{ $motion := slice (resources.Get "js/portfolio.js") (resources.Get "js/lighting.js") | resources.Concat "js/showcase.js" | minify | fingerprint }}
+  <script defer src="{{ $motion.RelPermalink }}" integrity="{{ $motion.Data.Integrity }}"></script>
+</head>
+<body class="showcase" id="top">
+  {{ $arrow := `<svg class="angle" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4H20V19"/></svg>` | safeHTML }}
+  {{ $work := .Params.projects }}
+  {{ $categories := .Params.categories }}
+  <a class="skip-link" href="#main" data-en="Skip to content">본문으로</a>
+  <header class="masthead">
+    <nav class="mast-inner" aria-label="Main">
+      <a class="signature" href="#top"><img src="/images/work/editions.svg" width="38" height="30" alt=""><span class="sr-only" data-en="Back to top">맨 위로</span></a>
+      <div class="language" role="group" aria-label="언어 / Language" hidden>
+        <button type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" lang="ko" aria-label="한국어" aria-pressed="true">KR</button>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="portfolio-title">
+      <h1 class="sr-only" id="portfolio-title" data-en="Portfolio">{{ .Title }}</h1>
+      <div class="intro-frame">
+        <div class="relief" aria-hidden="true">
+          <img src="/images/work/sculpture.webp" width="1280" height="1280" alt="" fetchpriority="high" draggable="false">
+          <canvas data-full="/images/work/light.webp" data-small="/images/work/light-small.webp"></canvas>
+        </div>
+        <nav class="intro-links" aria-labelledby="portfolio-title">
+          {{ range $categories }}
+          <a href="#{{ .id }}"><span data-en="{{ .english }}">{{ .title }}</span>{{ $arrow }}</a>
+          {{ end }}
+        </nav>
+      </div>
+    </section>
+    <section id="work" class="projects" aria-labelledby="portfolio-title">
+      <div class="wrap work-grid">
+        <nav class="work-index" aria-label="분류 / Categories">
+          {{ range $categories }}
+            {{ $items := where $work "category" .id }}
+            <div class="category">
+              <a id="nav-{{ .id }}" class="category-link" href="#{{ .id }}">
+                <span data-en="{{ .english }}">{{ .title }}</span><small>{{ len $items }}</small>{{ $arrow }}
+              </a>
+              <div class="work-items">
+                {{ range $items }}
+                  <a href="#{{ .slug }}"><small class="work-tag">{{ .tag }}</small><span data-en="{{ .service_en }}">{{ .service }}</span></a>
+                {{ end }}
+              </div>
+            </div>
+          {{ end }}
+        </nav>
+        <div class="cases">
+          {{ range $categories }}
+          <section class="case-group" id="{{ .id }}" aria-labelledby="nav-{{ .id }}">
+          {{ range where $work "category" .id }}
+          <article id="{{ .slug }}">
+            {{ with .mobile }}
+              <div class="cover app-screens">
+                {{ range . }}
+                  <a href="{{ .url | relURL }}" data-mobile>
+                    <img src="{{ .image | relURL }}" alt="" width="750" height="1552" loading="lazy">
+                    <span data-en="{{ .english }}">{{ .title }}</span>{{ $arrow }}
+                  </a>
+                {{ end }}
+              </div>
+            {{ end }}
+            <a class="case" href="{{ default (printf "work/%s/" .slug) .url | relURL }}" {{ if .mobile }}data-mobile{{ end }}>
+              {{ if not .mobile }}
+              <div class="cover {{ .slug }}" aria-hidden="true">
+                <img class="still" src="{{ .cover | relURL }}" alt="" loading="lazy">
+                {{ if eq .slug "filmroom" }}
+                  <span class="film-type">Red<br><span>Tide</span></span>
+                  <div class="reel"><img src="/work/filmroom/dawn.webp" alt="" loading="lazy"><img src="/work/filmroom/kiln.webp" alt="" loading="lazy"><img src="/work/filmroom/shoot.webp" alt="" loading="lazy"></div>
+                {{ end }}
+              </div>
+              {{ end }}
+              <div class="case-line">
+                <h2 class="work-tag">{{ .tag }}</h2>
+                <div class="case-info">
+                  <span data-en="{{ .kind_en | default .service_en }}">{{ .kind | default .service }}</span>
+                  {{ if .credit }}<small data-en="{{ .credit_en }}">{{ .credit }}</small>{{ end }}
+                </div>
+                {{ $arrow }}
+              </div>
+            </a>
+            {{ if eq .slug "filmroom" }}
+              <nav class="case-screens" aria-label="{{ .tag }}">
+                <a href="/work/filmroom/#about"><span data-en="About">스튜디오 소개</span>{{ $arrow }}</a>
+              </nav>
+            {{ else if eq .slug "rpm" }}
+              <nav class="case-screens" aria-label="{{ .tag }}">
+                <a href="/rpm/" data-mobile><span data-en="Buyer">구매자</span>{{ $arrow }}</a>
+                <a href="/rpm/partner/" data-mobile><span data-en="Seller">판매처</span>{{ $arrow }}</a>
+                <a href="/rpm/admin/"><span data-en="Admin">관리자</span>{{ $arrow }}</a>
+              </nav>
+            {{ else if eq .slug "listings" }}
+              <nav class="case-screens" aria-label="{{ .tag }}">
+                <a href="/work/listings/"><span data-en="Website">홈페이지</span>{{ $arrow }}</a>
+                <a href="/work/listings/?view=biz-information/auction-properties"><span data-en="Properties">매각·공매</span>{{ $arrow }}</a>
+                <a href="/work/listings/admin/"><span data-en="Admin">관리자</span>{{ $arrow }}</a>
+              </nav>
+            {{ else if eq .slug "form" }}
+              <nav class="case-screens" aria-label="{{ .tag }}">
+                <a href="/work/form/orders/"><span data-en="Track an order">주문 조회</span>{{ $arrow }}</a>
+                <a href="/work/form/orders/#staff"><span data-en="Manage orders">주문 관리</span>{{ $arrow }}</a>
+              </nav>
+            {{ end }}
+          </article>
+          {{ end }}
+          </section>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog class="app-view" aria-labelledby="nav-apps" closedby="any">
+    <button type="button" autofocus><span data-en="Close">닫기</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </dialog>
+</body>
+</html>

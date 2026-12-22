@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FORM · 가구 카탈로그</title>
+    <meta name="description" content="오크 가구 네 점의 크기와 마감을 비교해 보세요." />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#e6e5eb" />
+    <link rel="stylesheet" href="tokens.css?v=plum" />
+    <link rel="stylesheet" href="form.css?v=plum" />
+    <script type="module" src="form.js?v=2"></script>
+  </head>
+  <body>
+    <svg class="defs" aria-hidden="true">
+      <symbol id="arc" viewBox="0 0 900 720" overflow="visible"><path class="felt" d="M790 372Q830 372 830 412Q830 450 792 456L430 512Q330 526 290 430L112 42Q98 6 134 2Q168 -2 184 34L352 404Q366 434 404 428Z"/><path class="wood" d="M0 720A450 450 0 0 1 900 720H848A398 398 0 0 0 52 720Z"/><circle class="wood" cx="788" cy="414" r="20"/><circle class="wood" cx="226" cy="316" r="20"/></symbol>
+      <symbol id="disc" viewBox="0 0 900 370" overflow="visible"><path class="wood" d="M89 50H811A361 361 0 0 1 617 370H283A361 361 0 0 1 89 50Z"/><rect class="wood" x="425" y="50" width="50" height="320"/><rect class="wood" width="900" height="50" rx="14"/></symbol>
+      <symbol id="grid" viewBox="0 0 1200 780" overflow="visible"><rect class="wood" x="800" y="410" width="320" height="290"/><circle class="hole" cx="1068" cy="555" r="17"/><rect class="wood" y="40" width="1200" height="40"/><rect class="wood" y="370" width="1200" height="40"/><rect class="wood" y="700" width="1200" height="40"/><rect class="wood" x="40" width="40" height="780"/><rect class="wood" x="400" width="40" height="780"/><rect class="wood" x="760" width="40" height="780"/><rect class="wood" x="1120" width="40" height="780"/></symbol>
+      <symbol id="dome" viewBox="0 0 420 900" overflow="visible"><rect class="wood" x="197" y="268" width="26" height="592"/><rect class="wood" x="70" y="860" width="280" height="40" rx="8"/><circle class="wood" cx="210" cy="26" r="26"/><path class="wood" d="M0 268A210 210 0 0 1 420 268Z"/></symbol>
+    </svg>
+
+    <header class="top">
+      <h1>FORM</h1>
+      <p class="now"><span data-text="ko">라운지체어</span><span data-text="size">W 760 D 900 H 720 mm</span></p>
+      <a class="link tracking" href="orders/">주문 조회</a>
+      <a class="link closer" href="#detail">가까이 보기</a>
+      <a class="link back" href="/work/#form">작업 목록</a>
+    </header>
+
+    <form class="bar" aria-label="제품 구성" action="orders/#checkout" method="get">
+      <fieldset class="pieces">
+        <legend class="sr">제품</legend>
+        <label data-finish="oak">
+          <input type="radio" name="piece" value="arc" aria-label="Arc 라운지체어" checked />
+          <svg style="--w: 900; --h: 720" aria-hidden="true"><use href="#arc" /></svg>
+          <span>Arc</span>
+        </label>
+        <label data-finish="oak">
+          <input type="radio" name="piece" value="disc" aria-label="Disc 커피 테이블" />
+          <svg style="--w: 900; --h: 370" aria-hidden="true"><use href="#disc" /></svg>
+          <span>Disc</span>
+        </label>
+        <label data-finish="oak">
+          <input type="radio" name="piece" value="grid" aria-label="Grid 오픈 선반" />
+          <svg style="--w: 1200; --h: 780" aria-hidden="true"><use href="#grid" /></svg>
+          <span>Grid</span>
+        </label>
+        <label data-finish="oak">
+          <input type="radio" name="piece" value="dome" aria-label="Dome 플로어 램프" />
+          <svg style="--w: 420; --h: 900" aria-hidden="true"><use href="#dome" /></svg>
+          <span>Dome</span>
+        </label>
+      </fieldset>
+      <fieldset class="finishes">
+        <legend class="sr">마감</legend>
+        <label>
+          <input type="radio" name="finish" value="oak" checked />
+          <img src="swatch-oak.webp" width="120" height="80" alt="" />
+          <span>오크</span>
+        </label>
+        <label>
+          <input type="radio" name="finish" value="ink" />
+          <img src="swatch-ink.webp" width="120" height="80" alt="" />
+          <span>먹</span>
+        </label>
+        <label>
+          <input type="radio" name="finish" value="cobalt" />
+          <img src="swatch-cobalt.webp" width="120" height="80" alt="" />
+          <span>코발트</span>
+        </label>
+      </fieldset>
+      <div class="purchase">
+        <output id="unit-price" aria-label="제품 가격"></output>
+        <button type="submit">구매하기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </form>
+    <p class="sr" role="status"></p>
+
+    <main>
+      <section class="act" aria-label="제품 사진">
+        <div class="stage">
+          <div class="camera">
+            <div class="track">
+              <article class="frame on" data-piece="arc" data-finish="oak" style="--n: 0">
+                <div class="photo"><img src="arc-oak.webp" width="1536" height="1024" alt="Arc 라운지체어, 오크 마감" draggable="false" fetchpriority="high" /></div>
+                <div class="type"><h2 class="word" aria-label="Arc"><span style="--c: 0">A</span><span style="--c: 1">r</span><span style="--c: 2">c</span></h2></div>
+              </article>
+              <article class="frame" data-piece="disc" data-finish="oak" style="--n: 1" aria-hidden="true">
+                <div class="photo"><img src="disc-oak.webp" width="1536" height="1024" alt="Disc 커피 테이블, 오크 마감" draggable="false" /></div>
+                <div class="type"><h2 class="word" aria-label="Disc"><span style="--c: 0">D</span><span style="--c: 1">i</span><span style="--c: 2">s</span><span style="--c: 3">c</span></h2></div>
+              </article>
+              <article class="frame" data-piece="grid" data-finish="oak" style="--n: 2" aria-hidden="true">
+                <div class="photo"><img src="grid-oak.webp" width="1536" height="1024" alt="Grid 오픈 선반, 오크 마감" draggable="false" /></div>
+                <div class="type"><h2 class="word" aria-label="Grid"><span style="--c: 0">G</span><span style="--c: 1">r</span><span style="--c: 2">i</span><span style="--c: 3">d</span></h2></div>
+              </article>
+              <article class="frame" data-piece="dome" data-finish="oak" style="--n: 3" aria-hidden="true">
+                <div class="photo"><img src="dome-oak.webp" width="1536" height="1024" alt="Dome 플로어 램프, 오크 마감" draggable="false" /></div>
+                <div class="type"><h2 class="word" aria-label="Dome"><span style="--c: 0">D</span><span style="--c: 1">o</span><span style="--c: 2">m</span><span style="--c: 3">e</span></h2></div>
+              </article>
+            </div>
+          </div>
+          <div class="macro" data-piece="arc"><img src="arc-oak-detail.webp" width="1536" height="1024" alt="Arc의 벤딩 오크 프레임과 가로대가 만나는 부분, 오크 마감" fetchpriority="low" /></div>
+        </div>
+        <span id="detail"></span>
+      </section>
+
+      <section class="sheet" aria-label="치수와 재료">
+        <div class="lineup">
+          <button type="button" data-piece="arc" data-finish="oak" aria-pressed="true" aria-label="Arc, 깊이 900 높이 720 mm" style="--w: 900; --h: 720">
+            <svg aria-hidden="true"><use href="#arc" /></svg>
+            <i class="dw" aria-hidden="true"><b>900</b></i>
+            <i class="dh" aria-hidden="true"><b>720</b></i>
+          </button>
+          <button type="button" data-piece="disc" data-finish="oak" aria-pressed="false" aria-label="Disc, 너비 900 높이 370 mm" style="--w: 900; --h: 370">
+            <svg aria-hidden="true"><use href="#disc" /></svg>
+            <i class="dw" aria-hidden="true"><b>900</b></i>
+            <i class="dh" aria-hidden="true"><b>370</b></i>
+          </button>
+          <button type="button" data-piece="grid" data-finish="oak" aria-pressed="false" aria-label="Grid, 너비 1200 높이 780 mm" style="--w: 1200; --h: 780">
+            <svg aria-hidden="true"><use href="#grid" /></svg>
+            <i class="dw" aria-hidden="true"><b>1200</b></i>
+            <i class="dh" aria-hidden="true"><b>780</b></i>
+          </button>
+          <button type="button" data-piece="dome" data-finish="oak" aria-pressed="false" aria-label="Dome, 너비 420 높이 900 mm" style="--w: 420; --h: 900">
+            <svg aria-hidden="true"><use href="#dome" /></svg>
+            <i class="dw" aria-hidden="true"><b>420</b></i>
+            <i class="dh" aria-hidden="true"><b>900</b></i>
+          </button>
+        </div>
+        <div class="spec">
+          <h2 class="name"><span data-text="name">Arc</span></h2>
+          <dl>
+            <div><dt><span>크기</span></dt><dd><span>W 760 D 900 H 720 mm</span></dd></div>
+            <div><dt><span>구조</span></dt><dd><span>반원으로 굽힌 오크 프레임 2개</span></dd></div>
+            <div><dt><span>결합</span></dt><dd><span>둥근 가로대 관통 맞춤</span></dd></div>
+            <div><dt><span>시트</span></dt><dd><span>무염색 울 펠트, 좌면 높이 360 mm</span></dd></div>
+            <div><dt><span>마감</span></dt><dd><span>오크, 무광 오일</span></dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <figure class="group"><img src="cover.webp" width="1536" height="1024" loading="lazy" alt="먹 마감 Grid, 오크 마감 Disc와 Dome, 코발트 마감 Arc를 한자리에 놓은 모습" /></figure>
+    </main>
+  </body>
+</html>

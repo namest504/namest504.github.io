@@ -1,0 +1,31 @@
+/* Hallmark · macrostructure: vehicle workspace · tone: service app · anchor hue: navy
+ * Buyer and partner apps · P5 H5 E5 S5 R5 V4 */
+:root {
+  --ink: oklch(21% 0.057 264);
+  --muted: oklch(46% 0.036 255);
+  --line: oklch(88% 0.024 258);
+  --paper: oklch(96% 0.012 257);
+  --white: oklch(100% 0 0);
+  --accent: oklch(49% 0.24 263);
+  --blue-soft: oklch(93% 0.042 254);
+  --teal: oklch(42% 0.08 191);
+  --aqua: oklch(86% 0.135 198);
+  --charcoal: oklch(32% 0.085 261);
+  --subtle: oklch(95% 0.017 258);
+  --star-muted: oklch(60% 0.036 256);
+  --focus: var(--accent);
+  --veil: oklch(13% 0.035 255 / 0.48);
+  --black: oklch(15% 0.034 261);
+  --pale: oklch(83% 0.028 258);
+  --divider: oklch(86% 0.026 259);
+  --danger: oklch(48% 0.18 18);
+  --shadow: 0 3px 14px oklch(24% 0.05 258 / 0.04);
+  --radius: 13px;
+  --sans: RpmKR, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --display: Space, RpmKR, sans-serif;
+  --gutter: clamp(16px, 4.4vw, 72px);
+  --pad: clamp(16px, 2vw, 26px);
+  --gap: clamp(14px, 1.8vw, 24px);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --bottom: calc(64px + env(safe-area-inset-bottom));
+}

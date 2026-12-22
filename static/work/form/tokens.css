@@ -1,0 +1,64 @@
+/* Hallmark · macrostructure: Photographic configurator · tone: Swiss / Scandinavian · genre: modern-minimal
+ * theme: silver studio / plum ink / natural wood · Instrument Sans
+ * nav: edge text · footer: none, persistent finish bar · pre-emit critique: P5 H5 E4 S5 R5 V5
+ * Fictional furniture. Photographs generated for this concept. */
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('instrument-sans.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  --color-stone: #e6e5eb; /* Match the silver studio sweep in the product photos. */
+  --color-ink: oklch(20% 0.026 322);
+  --color-plum: oklch(34% 0.086 326);
+  --color-accent: oklch(43% 0.107 327);
+  --color-muted: oklch(42% 0.022 313);
+  --color-rule: oklch(27% 0.035 318 / 0.24);
+  --color-paper: oklch(98% 0.003 302);
+  --finish-blue: oklch(40% 0.19 264);
+  --color-oak: oklch(76% 0.072 73);
+  --color-felt: oklch(87% 0.025 85);
+  --color-black-oak: oklch(29% 0.012 60);
+  --color-focus: var(--color-accent);
+
+  --font-sans: 'Instrument Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --text-small: clamp(0.8125rem, 0.5rem + 0.45vw, 1.0625rem);
+  --text-body: clamp(0.9375rem, 0.65rem + 0.42vw, 1.1875rem);
+  --text-mark: clamp(1.375rem, 1rem + 0.5vw, 1.75rem);
+  --text-name: clamp(4.5rem, 17vw, 15rem);
+  --track-display: -0.055em;
+
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 120px;
+  --gutter: clamp(20px, 4.2vw, 88px);
+  --bar: calc(178px + env(safe-area-inset-bottom));
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.6, 0, 0.9, 0.4);
+  --ease-in-out: cubic-bezier(0.7, 0, 0.15, 1);
+  --dur-fast: 180ms;
+  --dur-wipe: 950ms;
+  --dur-dolly: 1250ms;
+}
+@media (max-height: 40rem) and (max-width: 39.99rem) {
+  :root {
+    --bar: calc(152px + env(safe-area-inset-bottom));
+  }
+}
+@media (min-width: 60rem) {
+  :root {
+    --bar: 104px;
+  }
+}
+@media (min-width: 40rem) and (max-height: 32rem) {
+  :root {
+    --bar: calc(56px + env(safe-area-inset-bottom));
+  }
+}

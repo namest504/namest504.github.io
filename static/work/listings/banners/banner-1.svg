@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="sans-serif"><rect width="100%" height="100%" fill="#1f4fd8"/>
+    <circle cx="704" cy="344.4" r="192" fill="#fff" opacity=".12"/>
+    <circle cx="560" cy="420" r="128" fill="#fff" opacity=".1"/>
+    <g fill="#fff"><text x="48" y="80" font-size="20">예시</text>
+    <text x="48" y="193.20000000000002" font-size="38" font-weight="700">공매 물건 한눈에 보기</text>
+    <text x="48" y="241.20000000000002" font-size="21">지역과 유형별로 찾는 가상 매물</text></g></svg>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <title>주문 조회 · FORM</title>
+    <meta name="theme-color" content="#502744">
+    <link rel="icon" href="../mark.svg">
+    <link rel="stylesheet" href="../tokens.css?v=plum">
+    <link rel="stylesheet" href="orders.css?v=plum">
+    <script type="module" src="orders.js?v=2"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell mast">
+        <a class="brand" href="../" aria-label="FORM 가구 카탈로그">FORM</a>
+        <nav aria-label="화면 선택">
+          <a href="#track">내 주문</a>
+          <a href="#staff">주문 관리 <span id="pending"></span></a>
+        </nav>
+        <a class="return" href="/work/#form" aria-label="포트폴리오로 돌아가기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg><span>포트폴리오</span></a>
+      </div>
+    </header>
+    <noscript>주문을 조회하려면 자바스크립트를 켜 주세요.</noscript>
+    <main class="shell">
+      <div id="invalid-product" class="empty" hidden>선택한 제품을 찾을 수 없습니다. <a href="../">카탈로그로 돌아가기</a></div>
+      <section id="customer" aria-labelledby="order-title">
+        <figure>
+          <img id="order-photo" width="1536" height="1024" alt="">
+          <figcaption><strong id="model"></strong><span id="finish"></span></figcaption>
+        </figure>
+        <form id="purchase" hidden>
+          <h1 id="checkout-title">주문서</h1>
+          <p id="description"></p>
+          <label>수량<select name="quantity"></select></label>
+          <label>배송지<select name="destination"></select></label>
+          <label>배송일<select name="delivery"></select></label>
+          <dl class="facts">
+            <div><dt>배송 및 설치</dt><dd>무료</dd></div>
+            <div><dt>합계</dt><dd><output id="amount"></output></dd></div>
+          </dl>
+          <p class="payment-note">실제로 결제되거나 배송되지 않습니다.</p>
+          <div class="actions">
+            <a class="secondary" id="edit" href="../">제품 변경</a>
+            <button class="primary" type="submit">주문 확정</button>
+          </div>
+        </form>
+        <div class="receipt" hidden>
+          <select id="my-orders" aria-label="주문 선택" hidden></select>
+          <div class="eyeline"><span id="reference"></span><span id="ordered"></span></div>
+          <h1 id="order-title" tabindex="-1"></h1>
+          <ol id="progress" aria-label="주문 단계"></ol>
+          <div class="booking">
+            <span id="delivery-label"></span>
+            <strong id="date"></strong>
+            <div id="feedback" role="status"></div>
+            <button id="change" class="primary"></button>
+          </div>
+          <dl class="facts">
+            <div><dt>받는 분</dt><dd id="recipient"></dd></div>
+            <div><dt>배송지</dt><dd id="address"></dd></div>
+            <div><dt>배송 방법</dt><dd>직접 배송 · 방문 설치</dd></div>
+          </dl>
+          <details>
+            <summary>결제 내역 <strong id="total"></strong></summary>
+            <dl class="facts"><div><dt id="product-line"></dt><dd id="price"></dd></div><div><dt>배송 및 설치</dt><dd>무료</dd></div></dl>
+          </details>
+        </div>
+      </section>
+      <section id="office" aria-labelledby="office-title" hidden>
+        <div class="workspace-head">
+          <h1 id="office-title">주문 관리</h1>
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input type="search" aria-label="주문 검색" placeholder="주문번호, 상품명, 지역 검색" autocomplete="off">
+          </label>
+        </div>
+        <div class="workspace">
+          <div id="queue">
+            <div id="filters" role="group" aria-label="주문 필터"></div>
+            <div class="columns" aria-hidden="true"><span>주문 상품</span><span>배송 지역</span><span>배송일</span><span>상태</span></div>
+            <div id="orders"></div>
+            <div class="empty" hidden>조건에 맞는 주문이 없습니다.<button id="clear">검색 조건 지우기</button></div>
+          </div>
+          <aside id="sheet" aria-label="주문 상세" tabindex="-1">
+            <button id="list">← 주문 목록</button>
+            <div class="eyeline"><strong id="staff-ref"></strong><span id="staff-status"></span></div>
+            <div class="product"><img id="staff-photo" alt=""><div><h2 id="staff-name"></h2><span id="variant"></span></div></div>
+            <dl class="facts" id="staff-facts"></dl>
+            <div id="decision"></div>
+            <section id="history"><h3>처리 내역</h3><ol></ol></section>
+          </aside>
+        </div>
+      </section>
+      <footer>
+        <span>가상 주문 · 이 브라우저에만 저장</span>
+        <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg>주문 초기화</button>
+      </footer>
+      <p id="notice" role="status"></p>
+    </main>
+    <dialog aria-labelledby="prompt">
+      <form>
+        <h2 id="prompt"></h2>
+        <p id="explanation"></p>
+        <fieldset id="choices"></fieldset>
+        <div class="actions"><button type="button" class="secondary" id="dismiss">닫기</button><button type="submit" class="primary" id="confirm"></button></div>
+      </form>
+    </dialog>
+  </body>
+</html>

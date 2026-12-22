@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>By the Sea · Cove Gallery</title>
+    <meta
+      name="description"
+      content="Four moving seascapes in Cove Gallery, a virtual exhibition overlooking the water."
+    />
+    <meta name="theme-color" content="#effaf9" />
+    <link rel="icon" href="cover.webp" />
+    <link rel="preload" href="newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="tokens.css?v=seaglass" />
+    <link rel="stylesheet" href="afterimage.css?v=seaglass" />
+    <script src="scenes.js" defer></script>
+    <script src="afterimage.js" defer></script>
+  </head>
+  <body id="top">
+    <header class="mast">
+      <a class="identity" href="#top">
+        <svg viewBox="0 0 44 36" aria-hidden="true">
+          <path class="sun" d="M8 17a14 14 0 0 1 28 0Z" />
+          <path d="M2 22q5-3 10 0t10 0 10 0 10 0M2 29q5-3 10 0t10 0 10 0 10 0" />
+        </svg>
+        Cove Gallery
+      </a>
+      <nav aria-label="Exhibition">
+        <a href="#works">Works</a>
+        <a href="#gallery">Gallery</a>
+        <a class="poster" href="poster.jpg" download="By-the-Sea.jpg" aria-label="Download exhibition poster"
+          >Poster <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-6-6 6 6 6-6M4 20h16" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <section aria-labelledby="title" class="exhibition">
+        <picture class="hall">
+          <source media="(max-width: 720px), (max-aspect-ratio: 4/5)" srcset="hall-tall.webp?v=seaglass" />
+          <img src="hall.webp?v=seaglass" alt="" width="2160" height="1260" fetchpriority="high" />
+        </picture>
+        <div class="invitation">
+          <h1 id="title">By the <span>Sea</span></h1>
+          <a class="enter" href="#works"
+            >View works <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7" /></svg
+          ></a>
+        </div>
+        <div class="hero-art">
+          <figure class="viewer">
+            <div class="frame">
+              <div id="print">
+                <img
+                  id="art"
+                  width="1536"
+                  height="1024"
+                  src="cover.webp"
+                  alt="Two deck chairs under a red and white umbrella by the sea"
+                  draggable="false"
+                  fetchpriority="high"
+                />
+                <canvas aria-hidden="true" hidden></canvas>
+              </div>
+            </div>
+            <figcaption>
+              <span class="caption"><span id="number">01 / 04</span> <span id="work-name">Beach</span></span>
+              <div class="controls" hidden>
+                <button id="play">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path class="pause" d="M8 5v14M16 5v14" />
+                    <path class="start" d="m7 5 11 7-11 7Z" />
+                  </svg>
+                  <span>Play</span>
+                </button>
+                <label>Waves <input type="range" min="0" max="100" value="48" /></label>
+              </div>
+              <div class="turn">
+                <button id="previous" aria-label="Previous painting" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7" /></svg>
+                </button>
+                <button id="next" aria-label="Next painting" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7" /></svg>
+                </button>
+                <button id="expand" aria-label="Enlarge painting" aria-expanded="false" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path class="open" d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" />
+                    <path class="close" d="m5 5 14 14M5 19 19 5" />
+                  </svg>
+                </button>
+              </div>
+            </figcaption>
+            <p role="status" class="visually-hidden"></p>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap collection" id="works" aria-labelledby="works-title">
+        <div class="section-title">
+          <h2 id="works-title">The works</h2>
+          <a class="poster" href="poster.jpg" download="By-the-Sea.jpg"
+            >Download poster
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v13m-6-6 6 6 6-6M4 20h16" /></svg
+          ></a>
+        </div>
+        <nav class="paintings" aria-label="Paintings">
+          <a href="cover.webp" data-scene="beach" aria-current="true"
+            ><img src="cover.webp" width="1536" height="1024" alt="" /><span>Beach</span></a
+          >
+          <a href="harbor.webp" data-scene="harbor"
+            ><img src="harbor.webp" width="1536" height="1024" alt="" /><span>Harbor</span></a
+          >
+          <a href="lighthouse.webp" data-scene="lighthouse"
+            ><img src="lighthouse.webp" width="1536" height="1024" alt="" /><span>Lighthouse</span></a
+          >
+          <a href="sunset.webp" data-scene="sunset"
+            ><img src="sunset.webp" width="1536" height="1024" alt="" /><span>Sunset</span></a
+          >
+        </nav>
+      </section>
+      <section class="inside" id="gallery" aria-labelledby="gallery-title">
+        <div class="wrap">
+          <img
+            src="gallery.webp?v=seaglass"
+            width="1680"
+            height="1050"
+            alt="Three framed paintings on the west wall of Cove Gallery, next to an arch overlooking the bay"
+            loading="lazy"
+          />
+          <div>
+            <h2 id="gallery-title">Cove Gallery</h2>
+            <a href="#top"
+              >Back to the exhibition
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <small>Virtual exhibition · Space modeled in Blender · AI-generated artwork</small
+      ><a class="back" href="/work/#afterimage"
+        >Portfolio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" /></svg
+      ></a>
+    </footer>
+    <dialog id="view-room" aria-label="Enlarged artwork"></dialog>
+  </body>
+</html>

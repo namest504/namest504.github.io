@@ -1,0 +1,28 @@
+{{/* Render real HTML at each address, including for direct visits on GitHub Pages. */}}
+{{ $routes := dict
+  "home" "자동차 부품 견적"
+  "garage" "내 차"
+  "parts" "부품 찾기"
+  "part" "부품 상세"
+  "request" "견적 요청"
+  "requests" "파츠 구매 현황"
+  "chat" "부품 문의"
+  "my" "마이페이지"
+  "quotes" "견적 비교"
+  "checkout" "주문서"
+  "payment" "결제 확인"
+  "orders" "주문·배송"
+  "order" "주문 상세"
+  "partner" "판매처"
+  "admin" "운영 관리"
+  "help" "고객센터"
+}}
+{{ range $key, $title := $routes }}
+  {{ $home := eq $key "home" }}
+  {{ $path := cond $home "rpm" (printf "rpm/%s" $key) }}
+  {{ $.AddPage (dict
+    "path" $path "kind" (cond $home "section" "page")
+    "title" $title "layout" "rpm" "params" (dict "screen" $key)
+    "build" (dict "list" "never") "sitemap" (dict "disable" true) "outputs" (slice "html")
+  ) }}
+{{ end }}

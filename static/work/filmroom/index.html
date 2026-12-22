@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Filmroom · 영상 제작 스튜디오</title>
+    <meta
+      name="description"
+      content="필름룸의 퍼포먼스 필름, 다큐멘터리, 브랜드 영상과 제작 과정"
+    />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#111117" />
+    <link rel="stylesheet" href="tokens.css?v=graphite" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        overflow-x: clip;
+        background: var(--color-coal);
+        color: var(--color-light);
+        font: var(--text-index) var(--font-body);
+      }
+      button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--space-sm);
+        border: 0;
+        padding: 0;
+        min-width: 44px;
+        min-height: 44px;
+        white-space: nowrap;
+        background: none;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      button:focus-visible {
+        outline: 3px solid var(--color-focus);
+        outline-offset: 3px;
+      }
+      button:active {
+        opacity: 0.72;
+      }
+      button:disabled {
+        opacity: 0.42;
+        cursor: default;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+        min-width: 0;
+        overflow-wrap: anywhere;
+        font-style: normal;
+      }
+      svg {
+        width: 1.35em;
+        height: 1.35em;
+        flex: none;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.5;
+      }
+      main {
+        position: relative;
+        min-height: 550px;
+        height: 100vh;
+        height: 100svh;
+        isolation: isolate;
+        overflow: clip;
+      }
+      section,
+      .still,
+      .still img,
+      .spread,
+      .wash,
+      .screen {
+        position: absolute;
+        inset: 0;
+        overflow: clip;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      header,
+      footer,
+      .rail,
+      .flip,
+      .folio {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      header,
+      footer {
+        position: absolute;
+        left: var(--gutter);
+        right: var(--gutter);
+        z-index: 3;
+      }
+      header {
+        top: 4.3%;
+      }
+      footer {
+        bottom: 4.5%;
+      }
+      .mono {
+        font: var(--text-caption) var(--font-mono);
+        font-variant-numeric: tabular-nums;
+      }
+      .jump {
+        font-weight: 600;
+        gap: 12px;
+      }
+      .jump svg,
+      .navlink span {
+        transition: transform var(--dur-fast) var(--ease-out);
+      }
+      .jump:hover svg {
+        transform: translate(3px, -3px);
+      }
+      #cinema {
+        background: var(--color-coal);
+      }
+      .logo {
+        font: 700 clamp(26px, 2.6vw, 56px) / 1 var(--font-display);
+        letter-spacing: -0.078em;
+      }
+      .logo span {
+        font-weight: 400;
+      }
+      .screen img {
+        transform-origin: 66% 42%;
+      }
+      .screen:first-child img {
+        object-position: 65% 27%;
+      }
+      .wash {
+        background:
+          linear-gradient(90deg, var(--color-tint), var(--color-haze) 65%),
+          linear-gradient(0deg, var(--color-shade), transparent 34%, transparent 78%, var(--color-tint));
+      }
+      .credit {
+        position: absolute;
+        left: var(--gutter);
+        top: 48%;
+        transform: translateY(-50%);
+        z-index: 2;
+      }
+      .credit h1 {
+        font: 700 min(10.8vw, 17.8vh) / 0.87 var(--font-display);
+        letter-spacing: -0.084em;
+        margin-left: -0.06em;
+      }
+      .credit h1 span,
+      .credit p {
+        display: block;
+        overflow: clip;
+      }
+      .credit b {
+        display: block;
+        font: inherit;
+        padding: 0 0.11em 0.11em 0;
+        margin-bottom: -0.045em;
+      }
+      .credit h1 span:nth-child(2) {
+        padding-left: 0.56em;
+      }
+      .credit p {
+        margin: var(--space-lg) 0 0 0.15em;
+        font-size: clamp(15px, 1.3vw, 24px);
+        font-weight: 500;
+        letter-spacing: -0.02em;
+      }
+      .credit p i {
+        display: inline-block;
+        vertical-align: middle;
+        width: 2em;
+        height: 2px;
+        margin-inline: 12px;
+        background: var(--color-accent);
+      }
+      #cinema footer {
+        align-items: end;
+      }
+      .rail {
+        gap: clamp(8px, 1.1vw, 20px);
+      }
+      .frame {
+        width: clamp(90px, 10.25vw, 198px);
+        aspect-ratio: 1.94;
+        position: relative;
+        overflow: hidden;
+      }
+      .frame img {
+        opacity: 0.62;
+        transition:
+          transform 360ms var(--ease-out),
+          opacity var(--dur-fast) var(--ease-out);
+      }
+      .frame:hover img {
+        transform: scale(1.08);
+        opacity: 1;
+      }
+      .frame[aria-pressed='true'] img {
+        opacity: 1;
+      }
+      .frame::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        border: 1px solid var(--color-line);
+      }
+      .frame[aria-pressed='true']::after {
+        border: 2px solid var(--color-light);
+      }
+      .frame em {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 4px;
+        background: var(--color-accent);
+        transform-origin: 0 0;
+        z-index: 2;
+      }
+      .counter {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        min-height: 44px;
+      }
+      .counter i {
+        width: 42px;
+        height: 1px;
+        background: var(--color-line);
+      }
+      .counter strong {
+        font-weight: 400;
+        color: var(--color-light);
+        font-size: 1.45em;
+      }
+      #about {
+        background: var(--color-sheet);
+        color: var(--color-light);
+        transform: translateY(101%);
+      }
+      #about header {
+        top: 2%;
+        height: 14%;
+        border-bottom: 1px solid var(--color-rule);
+      }
+      .mast {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        font: 400 min(6.45vw, 11vh) / 1 var(--font-book);
+        letter-spacing: -0.045em;
+      }
+      .folio {
+        position: absolute;
+        inset: 21% var(--gutter) 15%;
+        display: grid;
+        grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+        gap: 5vw;
+      }
+      .studio-photo {
+        position: relative;
+        height: 100%;
+        isolation: isolate;
+        overflow: clip;
+      }
+      .studio-photo img {
+        object-position: 50% 48%;
+      }
+      .studio-photo .still:nth-child(2) img {
+        object-position: 73% center;
+      }
+      .studio-info {
+        display: grid;
+        align-content: center;
+        gap: clamp(20px, 4vh, 52px);
+        word-break: keep-all;
+        letter-spacing: -0.025em;
+      }
+      .studio-lead {
+        font: 600 clamp(21px, min(2.15vw, 4vh), 44px) / 1.45 var(--font-body);
+        letter-spacing: -0.055em;
+      }
+      .chapters {
+        display: flex;
+        gap: clamp(20px, 2.4vw, 56px);
+        border-bottom: 1px solid var(--color-rule);
+      }
+      .chapters button {
+        position: relative;
+        color: var(--color-ash);
+        font-weight: 600;
+        min-height: clamp(48px, 6vh, 64px);
+      }
+      .chapters button[aria-pressed="true"],
+      .chapters button:hover {
+        color: var(--color-focus);
+      }
+      .chapters button i {
+        position: absolute;
+        inset: auto 0 -1px;
+        height: 2px;
+        background: var(--color-accent);
+        transform-origin: left;
+      }
+      .studio-copy {
+        color: var(--color-ash);
+        margin-top: clamp(12px, 2.6vh, 32px);
+        min-height: 6.8em;
+        font-size: clamp(15px, 1.23vw, 23px);
+        line-height: 1.75;
+      }
+      #about footer {
+        border-top: 1px solid var(--color-rule);
+        height: 9%;
+        bottom: 1%;
+      }
+      .footmark {
+        font: 500 1.35em var(--font-book);
+        letter-spacing: -0.035em;
+      }
+      .transport {
+        position: absolute;
+        z-index: 5;
+        right: var(--gutter);
+        bottom: 4.5%;
+        display: flex;
+        align-items: center;
+        gap: clamp(8px, 1.3vw, 24px);
+      }
+      .transport button {
+        font-size: 20px;
+      }
+      .transport button:hover {
+        color: var(--color-focus);
+      }
+      .transport button svg {
+        width: 22px;
+        height: 22px;
+      }
+      .about .transport {
+        color: var(--color-light);
+        bottom: calc(5.5% - 22px);
+      }
+      .transport button:active {
+        transform: scale(0.96);
+      }
+      .transport .play {
+        border-radius: 50%;
+        border: 1px solid currentColor;
+      }
+      .transport .play svg {
+        width: 18px;
+        height: 18px;
+      }
+      .play[data-running='true'] .resume,
+      .play[data-running='false'] .pause {
+        display: none;
+      }
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+      @media (max-width: 960px) {
+        .credit h1 {
+          font-size: min(14vw, 15vh);
+        }
+        .folio {
+          gap: 4vw;
+          grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+        }
+        .counter {
+          gap: 10px;
+        }
+        .counter i {
+          width: 20px;
+        }
+        .frame {
+          width: 10.5vw;
+        }
+        .mast {
+          font-size: 8.2vw;
+        }
+      }
+      @media (max-width: 700px), (max-aspect-ratio: 4/5) {
+        main {
+          min-height: 625px;
+        }
+        .screen:first-child img {
+          object-position: 70% 32%;
+        }
+        .screen img {
+          object-position: 64% center;
+        }
+        .wash {
+          background: linear-gradient(
+            0deg,
+            var(--color-shade) 3%,
+            var(--color-tint) 32%,
+            transparent 70%,
+            var(--color-tint)
+          );
+        }
+        .jump {
+          font-size: 13px;
+          gap: 6px;
+        }
+        .credit {
+          top: auto;
+          bottom: 28%;
+          transform: none;
+        }
+        .credit h1 {
+          font-size: min(20vw, 14vh);
+        }
+        .credit p {
+          font-size: 15px;
+          margin-top: 12px;
+        }
+        header {
+          top: 2.5%;
+        }
+        #cinema footer {
+          bottom: 3%;
+          align-items: center;
+        }
+        .rail {
+          position: absolute;
+          bottom: calc(100% + 2.5vh);
+          width: 100%;
+          gap: 10px;
+        }
+        .frame {
+          width: auto;
+          flex: 1;
+          min-width: 0;
+          max-height: 10.8vh;
+        }
+        .transport {
+          bottom: 3%;
+          gap: 8px;
+        }
+        #about header {
+          height: 10%;
+          top: 1%;
+        }
+        .mast {
+          position: static;
+          transform: none;
+          font-size: clamp(34px, 8vw, 56px);
+        }
+        #about .logo {
+          font-size: clamp(16px, 4vw, 26px);
+        }
+        .folio {
+          grid-template-columns: minmax(0, 1fr);
+          grid-template-rows: minmax(0, 1fr) auto;
+          gap: clamp(14px, 2.6vh, 28px);
+          inset: 14% var(--gutter) 12%;
+        }
+        .studio-photo {
+          min-height: 0;
+        }
+        .studio-info {
+          gap: 8px;
+        }
+        .studio-lead {
+          font-size: clamp(17px, 4.8vw, 25px);
+        }
+        .chapters button {
+          min-height: 44px;
+        }
+        .studio-copy {
+          font-size: clamp(14px, 3.5vw, 18px);
+          line-height: 1.55;
+          margin-top: 12px;
+          min-height: 6.2em;
+        }
+        .footmark {
+          font-size: 16px;
+        }
+      }
+      @media (max-width: 360px) {
+        .footmark {
+          font-size: 14px;
+        }
+        .transport {
+          gap: 3px;
+        }
+      }
+      .wash {
+        z-index: 1;
+        pointer-events: none;
+      }
+      .pictures {
+        isolation: isolate;
+        position: absolute;
+        inset: 0;
+      }
+      .space {
+        width: calc(132px + 2.6vw);
+      }
+      .credit h1 {
+        letter-spacing: -0.052em;
+      }
+      .logo {
+        letter-spacing: -0.05em;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+      #optics,
+      #gallery {
+        position: absolute;
+        inset: 0;
+        z-index: 6;
+        overflow: clip;
+        pointer-events: none;
+      }
+      #optics {
+        background: var(--color-void);
+      }
+      #optics img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform-origin: 0 0;
+      }
+      /* The bleed keeps the defocused lens opaque up to the edge of the screen. */
+      #optics canvas {
+        position: absolute;
+        inset: -64px;
+        width: calc(100% + 128px);
+        height: calc(100% + 128px);
+      }
+      .intro-type {
+        position: absolute;
+        top: 50%;
+        left: 6.6%;
+        transform: translateY(-50%);
+        line-height: 0.97;
+      }
+      .intro-type strong {
+        font: 700 8.65vw/1 var(--font-display);
+        letter-spacing: -0.08em;
+      }
+      .intro-type strong span {
+        font-weight: 400;
+        letter-spacing: -0.078em;
+      }
+      .intro-type p {
+        font: 500 clamp(15px, 1.4vw, 34px) var(--font-body);
+        letter-spacing: 0.18em;
+        margin: 1.3em 0 0 0.5em;
+      }
+      #gallery {
+        display: none;
+        background: var(--color-sheet);
+        perspective: 125vw;
+        perspective-origin: 50% 50%;
+        color: var(--color-light);
+      }
+      #panels {
+        position: absolute;
+        inset: 0;
+        transform-style: preserve-3d;
+      }
+      .panel {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 33vw;
+        height: 52vh;
+        backface-visibility: hidden;
+        overflow: clip;
+        background: var(--color-coal);
+        transform-origin: center;
+      }
+      .panel img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .panel:nth-child(1) img {
+        object-position: 70% center;
+      }
+      #opening {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        z-index: 2;
+      }
+      #opening strong {
+        font: 400 min(15vw, 24vh) / 0.95 var(--font-book);
+        letter-spacing: -0.063em;
+      }
+      #opening span {
+        font: 500 clamp(13px, 1.2vw, 22px) var(--font-body);
+        letter-spacing: 0.36em;
+        margin-top: 1.3em;
+      }
+      .scrub {
+        position: absolute;
+        z-index: 9;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        transform-origin: left center;
+        background: var(--color-accent);
+        pointer-events: none;
+      }
+      .intro .transport,
+      .bridge .transport {
+        color: var(--color-light);
+      }
+      .transport {
+        z-index: 8;
+      }
+      #replay {
+        position: absolute;
+        left: var(--gutter);
+        bottom: 4.5%;
+        z-index: 8;
+        gap: 10px;
+        font-weight: 500;
+      }
+      #replay svg {
+        width: 17px;
+        height: 17px;
+      }
+      #replay[hidden] {
+        display: none;
+      }
+      @media (max-aspect-ratio: 4/5) {
+        .intro-type {
+          left: 0;
+          top: 70%;
+          text-align: center;
+          width: 100%;
+        }
+        .intro-type strong {
+          font-size: 15.5vw;
+        }
+        .intro-type p {
+          font-size: 14px;
+          margin: 1em 0 0;
+        }
+        .panel {
+          width: 56vw;
+          height: 34vh;
+        }
+        #gallery {
+          perspective: 182vw;
+        }
+        #opening strong {
+          font-size: 21vw;
+        }
+        #opening span {
+          font-size: 12px;
+        }
+        #replay {
+          bottom: 3%;
+        }
+      }
+      .jump {
+        padding-inline-end: var(--space-xs);
+      }
+      .bridge .transport {
+        bottom: 4.5%;
+        background: var(--color-shade);
+        padding-inline: var(--space-sm);
+        border-radius: 30px;
+      }
+      @media (max-aspect-ratio: 4/5) {
+        .bridge .transport {
+          bottom: 3%;
+        }
+      }
+      .back {
+        position: absolute;
+        z-index: 10;
+        top: 3px;
+        left: 32%;
+        transform: translateX(-50%);
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
+        font: 500 12px var(--font-body);
+        padding: 0 14px;
+        text-decoration: none;
+        color: var(--color-light);
+        background: var(--color-shade);
+        border-radius: 0 0 12px 12px;
+        white-space: nowrap;
+      }
+      .back:focus-visible {
+        outline: 3px solid var(--color-focus);
+      }
+      @media (max-width: 700px) {
+        .back {
+          top: auto;
+          bottom: 0;
+          left: 0;
+          transform: none;
+          min-height: 44px;
+          border-radius: 0 10px 0 0;
+        }
+        main {
+          height: calc(100svh - 44px);
+          min-height: 530px;
+        }
+        body {
+          position: relative;
+          padding-bottom: 44px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg aria-hidden="true" width="0" height="0" style="position: absolute; width: 0; height: 0">
+      <defs>
+        <symbol id="arr" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8" /></symbol>
+        <symbol id="ext" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" /></symbol>
+      </defs>
+    </svg>
+    <a class="back" href="/work/#filmroom">← 포트폴리오</a>
+    <main aria-label="Filmroom">
+      <section id="cinema" aria-label="영상 작품">
+        <div class="pictures"></div>
+        <div class="wash"></div>
+        <header>
+          <div class="logo">Film<span>room</span></div>
+          <button class="jump" data-goto="3">
+            About <svg><use href="#ext" /></svg>
+          </button>
+        </header>
+        <div class="credits"></div>
+        <footer>
+          <div class="counter mono"><strong id="current">01</strong><i></i>03</div>
+          <nav class="rail" aria-label="작품 선택"></nav>
+          <div class="space"></div>
+        </footer>
+      </section>
+      <section id="about" aria-label="스튜디오 소개" inert>
+        <header>
+          <div class="logo">Film<span>room</span></div>
+          <h2 class="mast" lang="en">About</h2>
+          <button class="jump" data-goto="0">작품 보기 <svg><use href="#ext" /></svg></button>
+        </header>
+        <div class="folio">
+          <div class="studio-photo"></div>
+          <div class="studio-info">
+            <p class="studio-lead">필름룸은 퍼포먼스 필름과 다큐멘터리, 브랜드 영상을 만듭니다.</p>
+            <div>
+              <nav class="chapters" aria-label="스튜디오와 제작 과정"></nav>
+              <p class="studio-copy"></p>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <div class="footmark"><span id="chapter-name"></span> &nbsp; / &nbsp; <span id="chapter-no"></span></div>
+        </footer>
+      </section>
+      <div id="optics" aria-hidden="true">
+        <img src="tide.webp" alt="">
+        <canvas></canvas>
+        <div class="intro-type">
+          <strong>Film<span>room</span></strong>
+          <p>영상 제작 스튜디오</p>
+        </div>
+      </div>
+      <div id="gallery" aria-hidden="true">
+        <div id="panels"></div>
+        <div id="opening"><strong>About</strong><span>Filmroom</span></div>
+      </div>
+      <div class="scrub"></div>
+      <button id="replay" aria-label="작품으로 이동">
+        <svg viewBox="0 0 24 24"><path d="M12 2v19M5 14l7 7 7-7" /></svg>작품 보기
+      </button>
+      <nav class="transport" aria-label="재생 제어">
+        <button aria-label="이전 장면" id="prev">
+          <svg style="transform: rotate(180deg)"><use href="#arr" /></svg></button
+        ><button id="toggle" class="play" aria-label="일시정지" data-running="true">
+          <svg viewBox="0 0 24 24">
+            <path class="pause" stroke-width="4" d="M8 4v16m8-16v16" />
+            <path class="resume" fill="currentColor" d="M7 4v16l13-8Z" />
+          </svg></button
+        ><button aria-label="다음 장면" id="next">
+          <svg><use href="#arr" /></svg>
+        </button>
+      </nav>
+      <p id="status" class="sr" aria-live="polite"></p>
+    </main>
+    <script src="sequence.js?v=graphite"></script>
+    <script src="motion.js?v=studio"></script>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'self'"
+    />
+    <title>FIELD · 부동산신탁</title>
+    <meta
+      name="description"
+      content="FIELD 부동산신탁 상품 안내, 매각·공매 공고와 경영공시"
+    />
+    <link rel="icon" href="field.svg" />
+    <link rel="preload" href="/fonts/pretendard/pretendard.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#072e20" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="listings.css?v=pine" />
+    <link rel="stylesheet" href="guide.css" />
+    <link rel="stylesheet" href="support.css" />
+    <script src="store.js"></script>
+    <script type="module" src="listings.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="field-width header-inner">
+        <a class="wordmark" href="./" aria-label="FIELD 홈"
+          ><img src="field.svg" width="36" height="36" alt="" />FIELD</a
+        >
+        <nav class="primary-nav" aria-label="주요 메뉴"></nav>
+        <div class="utilities">
+          <a class="admin-entry" href="admin/" target="_blank" rel="noopener"
+            >관리자 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+          <button class="menu-button" aria-haspopup="dialog" aria-label="전체 메뉴">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <dialog id="sitemap" aria-label="전체 메뉴">
+      <div class="field-width">
+        <div class="map-heading">
+          <strong>전체 메뉴</strong
+          ><button aria-label="닫기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg>
+          </button>
+        </div>
+        <div class="map-groups"></div>
+        <a class="back" href="/work/#listings">← 포트폴리오</a>
+      </div>
+    </dialog>
+    <div id="page-heading" hidden></div>
+    <main id="content"><noscript>자바스크립트를 켜 주세요.</noscript></main>
+    <footer class="site-footer">
+      <div class="field-width">
+        <nav aria-label="약관 및 이용 안내"></nav>
+        <div class="foot-line">
+          <a class="wordmark" href="./"><img src="field.svg" width="28" height="28" alt="" />FIELD</a>
+          <p>공고는 예시이며 실제 입찰이나 상담은 접수되지 않습니다.</p>
+          <a href="/work/#listings">← 포트폴리오</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

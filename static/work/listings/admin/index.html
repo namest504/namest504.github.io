@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>FIELD 관리자</title>
+    <link rel="icon" href="../field.svg" />
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css" />
+    <meta name="theme-color" content="#072e20" />
+    <link rel="stylesheet" href="../tokens.css" />
+    <link rel="stylesheet" href="admin.css?v=pine" />
+    <script defer src="../store.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <aside id="side-menu">
+      <a class="brand" href="?view=buy">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 9 14 2v27H2zm15-7 13 7v6l-13-7zm0 10 13 7v6l-13-7zm0 10 13 7H17z" />
+        </svg>
+        <span lang="en">FIELD</span> <small>관리자</small>
+      </a>
+      <nav aria-label="관리자 메뉴">
+        <h2>물건</h2>
+        <a href="?view=buy"><i class="bi bi-building"></i>매각 및 공매 물건</a>
+        <h2>회사 소식·공시</h2>
+        <a href="?view=gongsi"><i class="bi bi-newspaper"></i>회사소식</a>
+        <a href="?view=gongsi&amp;type=MANAGEMENT"><i class="bi bi-file-earmark-bar-graph"></i>경영공시</a>
+        <a href="?view=gongsi&amp;type=MATERIAL"><i class="bi bi-file-earmark-text"></i>수시공시</a>
+        <a href="?view=gongsi&amp;type=CORPORATE_GOVERNANCE"><i class="bi bi-diagram-3"></i>지배구조법공시</a>
+        <a href="?view=gongsi&amp;type=ETC"><i class="bi bi-file-earmark"></i>기타공시</a>
+        <h2>접수</h2>
+        <a href="?view=inquiry"><i class="bi bi-chat-left-text"></i>고객 문의</a>
+        <a href="?view=asset"><i class="bi bi-envelope-paper"></i>익명 제보</a>
+        <a href="?view=notification"><i class="bi bi-bell"></i>알림 설정</a>
+        <h2>홈페이지</h2>
+        <a href="?view=advertise&amp;type=POPUP"><i class="bi bi-window-stack"></i>팝업</a>
+        <a href="?view=advertise&amp;type=BANNER"><i class="bi bi-image"></i>배너</a>
+        <a href="?view=faq"><i class="bi bi-question-circle"></i>FAQ</a>
+        <a href="?view=terms"><i class="bi bi-journal-text"></i>약관</a>
+        <h2>계정</h2>
+        <a href="?view=mypage"><i class="bi bi-person"></i>마이페이지</a>
+        <a href="?view=account"><i class="bi bi-people"></i>계정 관리</a>
+        <a href="?view=account/log"><i class="bi bi-clock-history"></i>계정 로그</a>
+      </nav>
+    </aside>
+    <div class="page-mask" hidden></div>
+    <div class="workspace">
+      <div class="demo-label">
+        <strong>개인정보 입력 금지</strong>
+        <span>변경 사항은 이 브라우저에만 저장됩니다.</span>
+        <a href="/work/#listings">포트폴리오</a>
+      </div>
+      <header class="page-head">
+        <button class="btn menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="side-menu">
+          <i class="bi bi-list"></i>
+        </button>
+        <h1 class="context">관리자</h1>
+        <div class="actions" id="page-links">
+          <a class="btn btn-outline-secondary" href="../" target="_blank" rel="noopener">홈페이지</a>
+          <button id="reset-demo" class="btn btn-outline-secondary" type="button" title="데이터 초기화" aria-label="데이터 초기화">
+            <i class="bi bi-arrow-counterclockwise"></i>
+          </button>
+          <a class="btn btn-outline-secondary" href="?view=login" title="로그인 화면" aria-label="로그인 화면">
+            <i class="bi bi-box-arrow-in-right"></i>
+          </a>
+        </div>
+      </header>
+      <nav id="section-tabs" aria-label="하위 메뉴"></nav>
+      <main id="work-area"></main>
+    </div>
+    <dialog id="confirmation" aria-labelledby="confirm-message">
+      <form method="dialog">
+        <p id="confirm-message"></p>
+        <div class="actions">
+          <button class="btn btn-outline-secondary" value="no" autofocus>취소</button>
+          <button class="btn btn-primary" value="yes">확인</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="feedback-message" role="status" popover="manual"></div>
+  </body>
+</html>

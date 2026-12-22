@@ -1,0 +1,640 @@
+/* Hallmark · macrostructure: Workbench · tone: utilitarian · anchor hue: navy blue
+ * studied: yes · DNA-source: image (user reference) · designed-as-app
+ * pre-emit critique: P4 H4 E4 S4 R4 V3 */
+.buyer {
+  color: var(--ink);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.buyer :where(h1, h2, h3, p, ul, ol, dl, dd, fieldset, legend) {
+  margin: 0;
+  padding: 0;
+}
+.buyer :where(ul, ol) {
+  list-style: none;
+}
+.buyer :where(h2, h3) {
+  font-size: 18px;
+  line-height: 1.35;
+}
+.buyer .panel {
+  padding: 20px;
+}
+.buyer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--subtle);
+}
+.buyer :is(h1, h2)[tabindex]:focus {
+  outline: none;
+}
+.by-count {
+  color: var(--accent);
+}
+.by-hint {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.by-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.by-back::before {
+  content: '←' / '';
+  margin-right: 6px;
+}
+.by-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-bottom: 20px;
+}
+.buyer .by-head h1 {
+  font-size: clamp(24px, 2.6vw, 30px);
+}
+.by-quiet {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.by-quiet:hover:not(:disabled) {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.buyer .by-empty {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  padding: 32px 20px;
+}
+.buyer .by-bidding {
+  background: var(--accent);
+  color: var(--white);
+}
+.buyer .by-waiting {
+  background: var(--muted);
+  color: var(--white);
+}
+.buyer .by-ordered {
+  background: var(--ink);
+  color: var(--white);
+}
+.by-error {
+  min-height: 1lh;
+  margin-top: 8px;
+  color: var(--danger);
+  font-size: 14px;
+  font-weight: 600;
+}
+.by-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  font-size: 14px;
+}
+.by-meta > span + span::before {
+  content: '';
+  display: inline-block;
+  height: 10px;
+  margin-right: 8px;
+  border-left: 1px solid var(--line);
+}
+
+/* 이름과 값 */
+.by-facts {
+  display: grid;
+  gap: 8px;
+}
+.by-facts > div {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+.by-facts dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+.by-facts dd {
+  font-size: 15px;
+  font-weight: 600;
+}
+.by-item {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+.by-item .muted {
+  font-size: 14px;
+}
+
+/* 구매 현황·등록 탭과 필터 */
+.by-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.by-switch a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+  font-weight: 650;
+}
+.by-switch a:hover {
+  color: var(--ink);
+}
+.by-switch [aria-current] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+}
+.by-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.by-chips button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--white);
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.by-chips button:hover {
+  border-color: var(--muted);
+}
+.by-chips [aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--white);
+}
+
+/* 내 차량 */
+.by-add::after {
+  content: '+' / '';
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+}
+.by-cars,
+.by-requests {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.by-car,
+.by-found {
+  display: grid;
+  gap: 16px;
+}
+.by-found {
+  scroll-margin-block: 16px 96px;
+}
+.by-car-top,
+.by-car-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.buyer :is(.by-car, .by-found) .rpm-plate {
+  justify-self: start;
+  padding: 8px 20px;
+  font-size: 18px;
+}
+.by-register {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+.by-register-side,
+.by-lookup {
+  display: grid;
+  gap: 16px;
+}
+.by-lookup > header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.by-lookup header .muted {
+  font-size: 14px;
+}
+.by-lookup header svg {
+  flex: none;
+  width: 44px;
+  padding: 10px;
+  border-radius: 50%;
+  background: var(--blue-soft);
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.by-lookup input[readonly] {
+  background: var(--subtle);
+  color: var(--muted);
+}
+.by-notice {
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--subtle);
+}
+.by-notice h3 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+.by-notice ul {
+  padding-left: 18px;
+  list-style: disc;
+  font-size: 14px;
+}
+.by-owned li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* 견적 요청 작성 */
+.by-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 16px;
+  align-items: start;
+}
+.by-fields,
+.by-options {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.by-options {
+  gap: 24px;
+}
+.buyer fieldset {
+  min-width: 0;
+  border: 0;
+}
+.buyer legend,
+.buyer .field > label {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.buyer .field > label {
+  margin-bottom: 0;
+}
+.by-more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: -12px;
+}
+.by-plates {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 144px), 1fr));
+  gap: 8px;
+}
+.by-parts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.by-choices {
+  display: flex;
+  gap: 8px;
+}
+.buyer :is(.by-plates, .by-parts, .by-choices) label {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  font-weight: 600;
+  text-align: center;
+}
+.buyer :is(.by-plates, .by-parts, .by-choices) input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+}
+.by-plates label {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 8px;
+  min-height: 64px;
+  padding: 12px 8px;
+  font-size: 14px;
+}
+.by-parts label {
+  overflow: clip;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.by-parts img {
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+}
+.by-parts label > span {
+  display: block;
+  padding: 10px 6px;
+}
+.by-choices label {
+  flex: 1;
+  padding: 10px 4px;
+  font-size: 15px;
+}
+.buyer :is(.by-plates, .by-parts, .by-choices) label:hover {
+  border-color: var(--muted);
+}
+.buyer :is(.by-plates, .by-parts, .by-choices) label:has(:checked) {
+  border-color: var(--accent);
+  background: var(--blue-soft);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.buyer :is(.by-plates, .by-parts, .by-choices) label:has(:focus-visible) {
+  outline: 3px solid var(--focus, var(--accent));
+  outline-offset: 2px;
+}
+.by-summary,
+.by-target {
+  position: sticky;
+  top: 16px;
+}
+.by-summary,
+.by-summary-body,
+.by-target {
+  display: grid;
+  gap: 16px;
+}
+.by-summary .by-facts,
+.by-target .by-facts {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.by-summary .by-hint {
+  margin: 0;
+}
+.by-pick {
+  padding: 24px 0;
+  text-align: center;
+}
+
+/* 구매 현황 */
+.by-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 12px 0;
+  white-space: nowrap;
+}
+.by-list-head select {
+  font-size: 14px;
+}
+.buyer .by-request {
+  position: relative;
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 12px 16px;
+  padding: 16px 16px 4px;
+}
+.by-request:hover {
+  border-color: var(--muted);
+}
+.by-request-main {
+  display: grid;
+  gap: 4px;
+  align-content: center;
+}
+.by-request-title {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.by-request h2 {
+  min-width: 0;
+  font-size: 16px;
+}
+.by-request h2 a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.by-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: 14px;
+}
+.by-request-foot {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 12px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.by-request-foot strong {
+  font-size: 16px;
+}
+.by-request-foot > div {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  margin: 0 -8px 0 auto;
+}
+
+/* 견적 비교 */
+.by-compare {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.by-item .badge {
+  margin-bottom: 6px;
+}
+.by-target-actions,
+.by-bid-actions {
+  display: flex;
+  gap: 8px;
+}
+.by-target-actions .btn,
+.by-bid-actions .btn {
+  flex: 1;
+  padding-inline: 8px;
+}
+.by-offers,
+.by-bids {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.by-bid {
+  display: grid;
+  gap: 12px;
+}
+.by-bid.is-chosen {
+  border-color: var(--ink);
+}
+.by-bid-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.by-star {
+  color: var(--accent);
+}
+.by-offer {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0 8px;
+  align-items: baseline;
+  justify-content: end;
+  font-size: 14px;
+  text-align: right;
+}
+.by-offer strong {
+  font-size: 22px;
+  line-height: 1.3;
+}
+.by-offer small {
+  grid-column: 1 / -1;
+  font-size: 13px;
+}
+.by-delivery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  font-size: 14px;
+}
+.by-delivery b {
+  color: var(--accent);
+}
+.buyer .by-courier {
+  background: var(--accent);
+  color: var(--white);
+}
+.by-breakdown {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.by-breakdown caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.by-breakdown :is(th, td) {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  font-weight: 500;
+  text-align: right;
+}
+.by-breakdown td {
+  white-space: nowrap;
+}
+.by-breakdown th:first-child {
+  text-align: left;
+}
+.by-breakdown thead th {
+  background: var(--subtle);
+  font-weight: 650;
+}
+.by-breakdown tfoot :is(th, td) {
+  font-weight: 700;
+}
+
+@media (max-width: 860px) {
+  .by-form,
+  .by-compare,
+  .by-register {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .by-summary,
+  .by-target {
+    position: static;
+  }
+}
+@media (max-width: 720px) {
+  .by-cars,
+  .by-requests {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .by-add {
+    width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  .buyer .panel {
+    padding: 16px;
+  }
+  .buyer .by-request {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 12px;
+    padding-bottom: 4px;
+  }
+  .by-chips {
+    gap: 5px;
+  }
+  .by-chips button {
+    padding: 0 10px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .by-chips button[data-act='filter'] {
+    padding-inline: clamp(5px, 1.8vw, 9px);
+    font-size: clamp(12px, 3.3vw, 14px);
+  }
+  .by-chips button[data-act='filter'] span {
+    display: none;
+  }
+  .by-offer {
+    justify-content: start;
+    text-align: left;
+  }
+  .by-breakdown {
+    font-size: 13px;
+  }
+  .by-breakdown :is(th, td) {
+    padding: 8px 6px;
+  }
+}
